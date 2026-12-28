@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Blog for Ambitious Dads | Trailblaiz",
   },
   description:
-    "Practical notes for ambitious dads on journaling, presence, and clearing your head. Written by Acie Tran, founder of Trailblaiz.",
+    "Practical notes for ambitious dads on journaling, presence, and clearing your head.",
   alternates: {
     canonical: "/blog/",
   },
@@ -20,13 +20,13 @@ export const metadata: Metadata = {
     url: "/blog/",
     title: "Blog for Ambitious Dads | Trailblaiz",
     description:
-      "Practical notes for ambitious dads on journaling, presence, and clearing your head. Written by Acie Tran, founder of Trailblaiz.",
+      "Practical notes for ambitious dads on journaling, presence, and clearing your head.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Blog for Ambitious Dads | Trailblaiz",
     description:
-      "Practical notes for ambitious dads on journaling, presence, and clearing your head. Written by Acie Tran, founder of Trailblaiz.",
+      "Practical notes for ambitious dads on journaling, presence, and clearing your head.",
   },
 };
 
@@ -43,11 +43,7 @@ export default function BlogIndexPage() {
             Notes for ambitious dads
           </h1>
           <p className="mt-4 text-pretty text-base leading-relaxed text-secondary sm:text-lg">
-            Practical writing on journaling, presence, and getting a clearer head, from{" "}
-            <Link href="/author/acie-tran/" className="text-link underline underline-offset-2 hover:text-accent">
-              Acie Tran
-            </Link>
-            , founder of Trailblaiz.
+            Practical writing on journaling, presence, and getting a clearer head.
           </p>
 
           <ul className="mt-10 space-y-4">
