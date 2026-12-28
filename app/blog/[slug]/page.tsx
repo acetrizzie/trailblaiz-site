@@ -127,7 +127,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <p className="mt-6 inline-flex rounded-tb-pill border border-border bg-surface-raised px-3 py-1 text-xs font-semibold text-secondary">
             {post.pillar}
           </p>
-          <h1 className="mt-4 text-balance text-3xl font-semibold leading-tight tracking-tight text-primary sm:text-4xl">
+          <h1 className="mt-4 text-balance text-4xl font-bold leading-[1.05] tracking-[-0.03em] text-primary sm:text-5xl">
             {post.title}
           </h1>
           <p className="mt-4 text-sm text-muted">
@@ -141,7 +141,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           </p>
 
           {post.coverImage ? (
-            <figure className="mt-8 aspect-[16/9] w-full overflow-hidden rounded-2xl border border-white/10 bg-surface">
+            <figure className="mt-8 aspect-[16/9] w-full overflow-hidden rounded-tb-2xl border border-border bg-surface shadow-tb-card">
               <img
                 src={post.coverImage}
                 alt={post.coverAlt || post.title}
@@ -163,9 +163,31 @@ export default async function BlogPostPage({ params }: PageProps) {
               <h2 id="related-heading" className="text-2xl font-semibold tracking-tight text-primary">
                 Related articles
               </h2>
-              <ul className="mt-4 space-y-3">
+              <ul className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {related.map((item) => (
-                  <li key={item.slug} className="rounded-tb-card border border-border bg-surface px-4 py-4 shadow-tb-inset">
+                  <li
+                    key={item.slug}
+                    className="group overflow-hidden rounded-tb-card border border-border bg-surface shadow-tb-inset transition-colors hover:border-border-strong"
+                  >
+                    {item.coverImage ? (
+                      <Link
+                        href={`/blog/${item.slug}/`}
+                        aria-hidden="true"
+                        tabIndex={-1}
+                        className="relative block aspect-[16/9] overflow-hidden bg-surface-raised"
+                      >
+                        <img
+                          src={item.coverImage}
+                          alt={item.coverAlt || item.title}
+                          width={1400}
+                          height={788}
+                          loading="lazy"
+                          decoding="async"
+                          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                        />
+                      </Link>
+                    ) : null}
+                    <div className="px-4 py-4">
                     <p className="type-caption text-accent-soft/90">{item.pillar}</p>
                     <Link
                       href={`/blog/${item.slug}/`}
@@ -174,6 +196,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                       {item.title}
                     </Link>
                     <p className="mt-2 text-sm leading-relaxed text-secondary">{item.description}</p>
+                    </div>
                   </li>
                 ))}
               </ul>

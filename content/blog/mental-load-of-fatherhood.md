@@ -26,13 +26,18 @@ midCta:
   headline: Set down the mental load without flipping back through old notebooks
   body: Say what's been circling, out loud, on a short walk. Trailblaiz remembers who you are, surfaces the patterns you keep coming back to, and gives you one concrete next move, so you never have to reread old pages to see them.
   buttonLabel: Try Trailblaiz on iPhone
+coverImage: "/blog/mental-load-of-fatherhood-hero-v1.webp"
+ogImage: "/blog/mental-load-of-fatherhood-hero-v1.jpg"
+coverAlt: "A dad sitting on the edge of a couch in a dim living room at night, a warm lamp glowing beside him and kids' toys on the floor."
 ---
 
 It's late. The kids are asleep, the dishes are done, and you're still running the list. The bill that renews next week. The thing you told yourself you'd handle at work. Whether you were short with your son at dinner. Nobody asked you to keep all of that in your head, and from the outside it can look like you've got it handled.
 
 That's a familiar version of the mental load of fatherhood. It isn't one dramatic moment. It's the quiet pile of bills, work, keeping everyone steady, and worries you don't say out loud, still open after the day is supposed to be over.
 
-If you've tried to think your way through it, you know how that goes. You turn it over, decide you'll deal with it tomorrow, and it's still there. Carrying it quietly doesn't sort it. It just keeps it moving.
+If you've tried to think your way through it, you know how that goes. You turn it over, decide you'll deal with it tomorrow, and it's still there.
+
+> Carrying it quietly doesn't sort it. It just keeps it moving.
 
 ## What is the mental load of fatherhood?
 
@@ -70,7 +75,11 @@ It often fails in three places.
 
 **Going back.** Even if you keep writing, the entries sit there. You dump thoughts into a notebook or a notes app and never go back to reread them, so you don't see your own patterns. The same worry can show up for weeks without you noticing it's the same worry.
 
-That's why "just journal" can feel useless even when the intention is good. The load gets written down, then left unread.
+That's why "just journal" can feel useless even when the intention is good.
+
+> The load gets written down, then left unread.
+
+{{photo:/blog/mental-load-of-fatherhood-inline-v1.webp|A single ceramic mug on a quiet kitchen counter at night, lit by a warm under-cabinet light.}}
 
 ## Talking it out, seeing the pattern, picking one next move
 

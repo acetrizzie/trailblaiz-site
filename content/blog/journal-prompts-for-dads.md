@@ -18,13 +18,18 @@ midCta:
   headline: Speak these prompts out loud and get one concrete next move
   body: Trailblaiz is a smart journal built for walking and talking. Answer a prompt out loud on your walk, and it remembers who you are, surfaces the patterns across what you've said, and gives you one concrete next move.
   buttonLabel: Try Trailblaiz on iPhone
+coverImage: "/blog/journal-prompts-for-dads-hero-v1.webp"
+ogImage: "/blog/journal-prompts-for-dads-hero-v1.jpg"
+coverAlt: "A dad standing on a wooden back porch in warm late-afternoon light, hands in his jacket pockets, looking out toward the trees."
 ---
 
 You walk through the front door after work, and your head is still stuck in the last meeting. Someone asks how your day was, and you answer a little faster than you meant to. Later, the house finally goes quiet after bedtime. You get ten minutes to yourself, and you don't even know where to start sorting out what you're carrying.
 
 That moment is familiar to a lot of dads. You're not short on thoughts. You're short on a simple way to start saying them.
 
-These journal prompts for dads are for that moment. They're questions you can answer in your own words, out loud, without turning the evening into homework. You don't need the perfect prompt. You need one that matches where you actually are.
+These journal prompts for dads are for that moment. They're questions you can answer in your own words, out loud, without turning the evening into homework.
+
+> You don't need the perfect prompt. You need one that matches where you actually are.
 
 They're grouped by real dad moments: the transition home, the mental load you carry quietly, the pull between providing and being present, and the ambitions and joy that are still yours. They're written to be spoken on a 10 to 15 minute walk. Pick one or two. Leave the rest.
 
@@ -68,6 +73,8 @@ Dads carry a lot that nobody sees: the schedule, the money, the thing you said y
 - What do I need to say so it stops circling?
 
 You don't have to solve the list on the walk. Naming it is already a way to stop carrying it only in your head.
+
+{{photo:/blog/journal-prompts-for-dads-inline-v1.webp|A dad seen from behind walking past a wooden park bench in late-afternoon light through the trees.|Pick one or two prompts. Leave the rest.}}
 
 {{midcta}}
 

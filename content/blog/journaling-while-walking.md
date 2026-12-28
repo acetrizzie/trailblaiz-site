@@ -36,7 +36,11 @@ You finally step outside after bedtime, or in that gap between work and home. Ea
 
 The trouble is what happens next. You don't want to stop, pull out a notebook, and write it down on the sidewalk. And if you wait until you're home, half of it is gone, or it's back to circling.
 
-That's the practical case for journaling while walking. You talk it out as you go, without stopping to write. A few honest minutes on a familiar loop can be the whole entry.
+That's the practical case for journaling while walking.
+
+> You talk it out as you go, without stopping to write.
+
+A few honest minutes on a familiar loop can be the whole entry.
 
 ## How do I journal while walking without stopping to write?
 
@@ -74,7 +78,11 @@ A lot of dads like the idea of journaling and still don't keep it up. Traditiona
 
 **Going back.** Even when the entries exist, they sit in a notebook or a notes app. You don't go back and reread them, so you don't see your own patterns. The same thought can come up for weeks without you noticing it's the same thought.
 
-Walking and talking gets around the first problem because you don't have to stop and write. The other two still matter. Getting the words out isn't the same as seeing what they add up to.
+Walking and talking gets around the first problem because you don't have to stop and write. The other two still matter.
+
+> Getting the words out isn't the same as seeing what they add up to.
+
+{{photo:/blog/journaling-while-walking-inline-v1.webp|A quiet neighborhood sidewalk at dusk, with warm porch lights glowing along the houses and trees overhead.}}
 
 ## What happens after the walk
 
