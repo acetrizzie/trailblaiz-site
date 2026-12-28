@@ -1,4 +1,4 @@
-/** Public site URL — set in `.env.local` for builds (defaults to production domain). */
+/** Public site URL: set in `.env.local` for builds (defaults to production domain). */
 export const siteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://trailblaiz.me"
 ).replace(/\/$/, "");
@@ -17,7 +17,7 @@ export const siteConfig = {
   title: "Trailblaiz | The smart journal for ambitious dads",
   appStoreUrl: appStoreUrl || DEFAULT_APP_STORE_URL,
   reviewUrl: "https://apps.apple.com/app/id6761481117?action=write-review",
-  /** Live app policy — trailblaiz.me /privacy and /terms 301 here. */
+  /** Live app policy: trailblaiz.me /privacy and /terms 301 here. */
   privacyUrl: "https://api.trailblaiz.me/privacy",
   termsUrl: "https://api.trailblaiz.me/terms",
   description:
@@ -33,8 +33,17 @@ export const siteConfig = {
     url: "https://www.linkedin.com/in/acietran/",
   },
   social: {
-    instagram: "https://www.instagram.com/trailblaizapp/",
+    instagram: "https://www.instagram.com/trailblaiz.me/",
     linkedin: "https://www.linkedin.com/in/acietran/",
+    founder: {
+      instagram: "https://www.instagram.com/acietran/",
+      youtube: "https://www.youtube.com/@acetrizzie",
+      linkedin: "https://www.linkedin.com/in/acietran/",
+    },
+    brand: {
+      instagram: "https://www.instagram.com/trailblaiz.me/",
+      tiktok: "https://www.tiktok.com/@trailblaizin",
+    },
   },
   keywords: [
     "voice journal",

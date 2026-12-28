@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { BrandMark } from "@/components/BrandMark";
+import { SocialFollowCta } from "@/components/SocialFollowCta";
 import { siteConfig } from "@/lib/site";
 
 export function SiteFooter() {
@@ -49,6 +50,9 @@ export function SiteFooter() {
             Accessibility
           </Link>
         </nav>
+      </div>
+      <div className="mx-auto mt-8 w-full max-w-content border-t border-border-subtle px-4 pt-6">
+        <SocialFollowCta variant="footer" placement="site_footer" />
       </div>
     </footer>
   );

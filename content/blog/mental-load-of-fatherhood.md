@@ -26,9 +26,9 @@ midCta:
   headline: Set down the mental load without flipping back through old notebooks
   body: Say what's been circling, out loud, on a short walk. Trailblaiz remembers who you are, surfaces the patterns you keep coming back to, and gives you one concrete next move, so you never have to reread old pages to see them.
   buttonLabel: Try Trailblaiz on iPhone
-coverImage: "/blog/mental-load-of-fatherhood-hero-v1.webp"
-ogImage: "/blog/mental-load-of-fatherhood-hero-v1.jpg"
-coverAlt: "A dad sitting on the edge of a couch in a dim living room at night, a warm lamp glowing beside him and kids' toys on the floor."
+coverImage: "/blog/mental-load-of-fatherhood-hero-v2.webp"
+ogImage: "/blog/mental-load-of-fatherhood-hero-v2.jpg"
+coverAlt: "A rain-streaked window at night looking out over softly glowing city lights, with a warm desk lamp, a mug, and a small wooden toy on the windowsill."
 ---
 
 It's late. The kids are asleep, the dishes are done, and you're still running the list. The bill that renews next week. The thing you told yourself you'd handle at work. Whether you were short with your son at dinner. Nobody asked you to keep all of that in your head, and from the outside it can look like you've got it handled.

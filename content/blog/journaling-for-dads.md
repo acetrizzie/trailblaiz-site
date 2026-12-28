@@ -27,9 +27,9 @@ midCta:
   headline: Talk it out on a walk instead of staring at a blank page
   body: Trailblaiz is a smart journal built for walking and talking. Say what's on your mind as you go, and it remembers who you are, surfaces what keeps coming up, and gives you one concrete next move.
   buttonLabel: Try Trailblaiz on iPhone
-coverImage: "/blog/journaling-for-dads-hero-v1.webp"
-ogImage: "/blog/journaling-for-dads-hero-v1.jpg"
-coverAlt: "A dad sitting at a wooden kitchen table in soft morning light, looking toward a sunlit window, with a coffee mug and a closed notebook on the table."
+coverImage: "/blog/journaling-for-dads-hero-v2.webp"
+ogImage: "/blog/journaling-for-dads-hero-v2.jpg"
+coverAlt: "A worn closed leather notebook, a brass pen, a handmade ceramic mug, and a retro cassette recorder on a weathered wooden desk in slanted morning window light."
 ---
 
 You pull into the driveway after a long day, and your head is still spinning. There are a hundred things running through your mind: the meeting that isn't finished, the thing you meant to handle, the way you wanted to walk through the door. You sit there for a minute before you go in, because you know the house is about to need you.

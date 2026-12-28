@@ -26,9 +26,9 @@ midCta:
   headline: Unload work mode on a 10-minute walk before you walk in the door
   body: Say what's following you home while you're still outside. Trailblaiz is a smart journal built for walking and talking. It remembers who you are, surfaces the pattern if work mode keeps following you home, and gives you one concrete next move.
   buttonLabel: Try Trailblaiz on iPhone
-coverImage: "/blog/provider-and-present-hero-v1.webp"
-ogImage: "/blog/provider-and-present-hero-v1.jpg"
-coverAlt: "A dad sitting in the driver's seat of a parked car at dusk, hands on the steering wheel, with a warmly lit home visible behind him."
+coverImage: "/blog/provider-and-present-hero-v2.webp"
+ogImage: "/blog/provider-and-present-hero-v2.jpg"
+coverAlt: "Seen from behind inside a parked car at dusk, a driver's hands resting on the steering wheel, the dashboard glowing softly, and a warmly lit house porch ahead in the evening mist."
 ---
 
 You did what you said you'd do today. You showed up, you provided, and you got the work done. Then you walk in the door, and you're still in that mode. You're scanning for the next thing. You answer a little too fast. You're sitting at the table, and your head is still in the problem you left at the office.

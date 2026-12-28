@@ -18,9 +18,9 @@ midCta:
   headline: Speak these prompts out loud and get one concrete next move
   body: Trailblaiz is a smart journal built for walking and talking. Answer a prompt out loud on your walk, and it remembers who you are, surfaces the patterns across what you've said, and gives you one concrete next move.
   buttonLabel: Try Trailblaiz on iPhone
-coverImage: "/blog/journal-prompts-for-dads-hero-v1.webp"
-ogImage: "/blog/journal-prompts-for-dads-hero-v1.jpg"
-coverAlt: "A dad standing on a wooden back porch in warm late-afternoon light, hands in his jacket pockets, looking out toward the trees."
+coverImage: "/blog/journal-prompts-for-dads-hero-v2.webp"
+ogImage: "/blog/journal-prompts-for-dads-hero-v2.jpg"
+coverAlt: "A solitary figure in a dark jacket, seen from behind, standing on a wooden porch at golden-hour twilight and looking out over a lake and distant hills."
 ---
 
 You walk through the front door after work, and your head is still stuck in the last meeting. Someone asks how your day was, and you answer a little faster than you meant to. Later, the house finally goes quiet after bedtime. You get ten minutes to yourself, and you don't even know where to start sorting out what you're carrying.
