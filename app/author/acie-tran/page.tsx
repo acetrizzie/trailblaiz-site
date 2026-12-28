@@ -5,6 +5,7 @@ import Link from "next/link";
 import { JsonLdScript } from "@/components/JsonLdScript";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SocialFollowCta } from "@/components/SocialFollowCta";
 import { formatPostDate, getAllPosts } from "@/lib/blog";
 import { siteConfig } from "@/lib/site";
 
@@ -46,7 +47,11 @@ export default function AuthorPage() {
       name: "Trailblaiz",
       url: `${siteConfig.url}/`,
     },
-    sameAs: [siteConfig.social.linkedin],
+    sameAs: [
+      siteConfig.social.linkedin,
+      siteConfig.social.founder.instagram,
+      siteConfig.social.founder.youtube,
+    ],
   };
 
   return (
@@ -92,6 +97,10 @@ export default function AuthorPage() {
               <p>
                 My mission is simple: helping ambitious fathers find their joy again. I want other dads on this walk with me, and a community of fathers is coming so we can walk it together.
               </p>
+            </div>
+
+            <div className="mt-10 max-w-prose">
+              <SocialFollowCta variant="card" placement="author_page" />
             </div>
 
             <section aria-labelledby="author-articles-heading" className="mt-12 max-w-prose">

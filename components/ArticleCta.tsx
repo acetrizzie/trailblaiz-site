@@ -4,6 +4,7 @@ import { useEffect } from "react";
 
 import { AppStoreDownload } from "@/components/AppStoreDownload";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
+import { SocialFollowCta } from "@/components/SocialFollowCta";
 import {
   trackBlogAppStoreClick,
   trackBlogNewsletterSignup,
@@ -111,6 +112,8 @@ export function ArticleCta({ articleSlug }: { articleSlug: string }) {
           <NewsletterSignup />
         </div>
       </section>
+
+      <SocialFollowCta variant="card" placement="blog_article" articleSlug={articleSlug} />
     </div>
   );
 }
