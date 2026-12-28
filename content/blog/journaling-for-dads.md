@@ -27,13 +27,20 @@ midCta:
   headline: Talk it out on a walk instead of staring at a blank page
   body: Trailblaiz is a smart journal built for walking and talking. Say what's on your mind as you go, and it remembers who you are, surfaces what keeps coming up, and gives you one concrete next move.
   buttonLabel: Try Trailblaiz on iPhone
+coverImage: "/blog/journaling-for-dads-hero-v1.webp"
+ogImage: "/blog/journaling-for-dads-hero-v1.jpg"
+coverAlt: "A dad sitting at a wooden kitchen table in soft morning light, looking toward a sunlit window, with a coffee mug and a closed notebook on the table."
 ---
 
 You pull into the driveway after a long day, and your head is still spinning. There are a hundred things running through your mind: the meeting that isn't finished, the thing you meant to handle, the way you wanted to walk through the door. You sit there for a minute before you go in, because you know the house is about to need you.
 
 Then someone says, "You should journal." And the honest thought that comes back is, who has time to sit down with a notebook and write a diary?
 
-If that's you, you're not behind, and you're not doing it wrong. A lot of dads want a clearer head. They just don't want another blank page waiting at the end of the day. The good news is that talking counts. A few honest minutes, said out loud on a walk, in the car, or once the house is quiet, can be journaling for dads who don't like writing. You don't need a diary. You need somewhere for what's already in your head to land.
+If that's you, you're not behind, and you're not doing it wrong. A lot of dads want a clearer head. They just don't want another blank page waiting at the end of the day.
+
+> The good news is that talking counts.
+
+A few honest minutes, said out loud on a walk, in the car, or once the house is quiet, can be journaling for dads who don't like writing. You don't need a diary. You need somewhere for what's already in your head to land.
 
 A lot of dads already think while they move. In the car after pickup. On the walk from the office to the train. Around the block once the house is quiet. The thoughts are already there. The hard part is getting them out of your head in a way you can actually use.
 
@@ -53,7 +60,9 @@ Writing asks for a setup. Sit down. Find the notebook. Decide how to begin. Afte
 
 There's also the voice in your head that edits before you start. It wants the sentence to sound finished. So the page stays blank, and the thought keeps circling.
 
-Talking skips that edit. You can start in the middle. You can repeat yourself. You can say "I don't know yet" and keep going. Messy is fine. The point is to get it out, not to write something worth keeping in a drawer.
+Talking skips that edit. You can start in the middle. You can repeat yourself. You can say "I don't know yet" and keep going.
+
+> Messy is fine. The point is to get it out, not to write something worth keeping in a drawer.
 
 ## Talking counts as journaling
 
@@ -64,6 +73,8 @@ If you talk through your day, name what felt heavy, and say what you want tomorr
 This is especially practical if you already talk things out when you walk. [Acie Tran](/author/acie-tran/), who built Trailblaiz, started on nightly walks after his son was in bed, talking things out to clear his head. That isn't a lesser version of journaling. For many dads, it's the version that actually happens.
 
 You can still write if you like writing. Some dads think better with a pen. Use that. The point isn't to replace writing. It's to stop making writing the only way in.
+
+{{photo:/blog/journaling-for-dads-inline-v1.webp|Sneakers stepping along a quiet tree-lined neighborhood sidewalk in soft morning light, with long shadows across the pavement.|A few honest minutes on a walk can be the whole entry.}}
 
 ## How to start when you don't like writing
 

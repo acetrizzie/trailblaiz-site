@@ -26,13 +26,20 @@ midCta:
   headline: Unload work mode on a 10-minute walk before you walk in the door
   body: Say what's following you home while you're still outside. Trailblaiz is a smart journal built for walking and talking. It remembers who you are, surfaces the pattern if work mode keeps following you home, and gives you one concrete next move.
   buttonLabel: Try Trailblaiz on iPhone
+coverImage: "/blog/provider-and-present-hero-v1.webp"
+ogImage: "/blog/provider-and-present-hero-v1.jpg"
+coverAlt: "A dad sitting in the driver's seat of a parked car at dusk, hands on the steering wheel, with a warmly lit home visible behind him."
 ---
 
 You did what you said you'd do today. You showed up, you provided, and you got the work done. Then you walk in the door, and you're still in that mode. You're scanning for the next thing. You answer a little too fast. You're sitting at the table, and your head is still in the problem you left at the office.
 
 Wanting to build, earn, and take care of your family is a good thing. Being a good provider and a present father shouldn't feel like opposites. The hard part is when the habits that make you sharp at work follow you through the front door.
 
-You're not doing it wrong because you care about providing. You're running into a line that didn't get drawn. The version of you that solves problems all day is still switched on, and the people at home are getting that version instead of the one who actually arrived.
+
+
+> You're not doing it wrong because you care about providing. You're running into a line that didn't get drawn.
+
+The version of you that solves problems all day is still switched on, and the people at home are getting that version instead of the one who actually arrived.
 
 ## Why can being a good provider make it harder to be a present father?
 
@@ -62,6 +69,8 @@ Say the thing that's following you home. Say who you want to be in the first few
 
 If you want prompts for that transition, the after-work group in [journal prompts for dads](/blog/journal-prompts-for-dads/) is written to be spoken out loud.
 
+{{photo:/blog/provider-and-present-inline-v1.webp|A dad and his young son walking side by side down a sunlit neighborhood sidewalk, seen from behind.}}
+
 {{takeaways}}
 
 ## Why the notebook often doesn't stick
@@ -84,7 +93,9 @@ Then the move can be small. Put the laptop away. Sit down for the story. Leave t
 
 It's on the iPhone App Store, with a 7-day free trial. Pro is $119.99 a year. Google Play coming in 2027. For how it works, see the [FAQ](/faq/).
 
-[Acie Tran](/author/acie-tran/) built Trailblaiz as a single dad who was trying to grow a business while working a nine-to-five, and who felt his ambitions taking away his ability to be a present, joyful father to his son. The providing wasn't the enemy. Losing the presence was the cost he didn't want.
+[Acie Tran](/author/acie-tran/) built Trailblaiz as a single dad who was trying to grow a business while working a nine-to-five, and who felt his ambitions taking away his ability to be a present, joyful father to his son.
+
+> The providing wasn't the enemy. Losing the presence was the cost he didn't want.
 
 ## Draw the line, then be home
 
