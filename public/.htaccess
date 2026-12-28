@@ -1,0 +1,21 @@
+# LiteSpeed / Apache — map clean URLs to Next.js static export
+# With trailingSlash: true, pages live at /faq/index.html, etc.
+Options -MultiViews
+DirectorySlash On
+RewriteEngine On
+
+# Canonical legal docs live on the app API (before any local HTML).
+RewriteRule ^privacy(/index\.html)?/?$ https://api.trailblaiz.me/privacy [R=301,L]
+RewriteRule ^terms(/index\.html)?/?$ https://api.trailblaiz.me/terms [R=301,L]
+
+# Skip real files
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# /faq or /faq/ -> faq/index.html
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^(.+?)/?$ $1/index.html [L]
+
+# Legacy: /faq.html still works if present
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]

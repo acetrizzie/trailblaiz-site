@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env
+.env.*
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
+archive*.zip
+trailblaiz-backup-*
