@@ -1,0 +1,261 @@
+{
+  "generatedAt": "2026-08-11T16:29:59.285Z",
+  "font": "SF Pro Rounded (SFNSRounded.ttf)",
+  "symbolSizes": [
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "wordmarkWidths": [
+    800,
+    1600,
+    3200,
+    6400
+  ],
+  "trailSymbol": [
+    {
+      "folder": "gradient",
+      "sizes": [
+        512,
+        1024,
+        2048,
+        4096
+      ]
+    },
+    {
+      "folder": "on-black",
+      "sizes": [
+        512,
+        1024,
+        2048,
+        4096
+      ]
+    },
+    {
+      "folder": "on-white",
+      "sizes": [
+        512,
+        1024,
+        2048,
+        4096
+      ]
+    },
+    {
+      "folder": "transparent",
+      "sizes": [
+        512,
+        1024,
+        2048,
+        4096
+      ]
+    },
+    {
+      "folder": "master",
+      "note": "Pixel-perfect upscale of assets/images/icon.png",
+      "variants": [
+        "gradient",
+        "on-black",
+        "on-white"
+      ],
+      "sizes": [
+        512,
+        1024,
+        2048,
+        4096
+      ]
+    }
+  ],
+  "wordmark": [
+    {
+      "tier": "hero",
+      "note": "Today mic screen — fontSize 46, weight 800, letterSpacing 5.5",
+      "variants": [
+        {
+          "folder": "on-black",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "on-white",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "transparent-on-dark",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "transparent-on-light",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "gradient-on-black",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "gradient-transparent",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "sub-screen",
+      "note": "Trails / Identity headers — fontSize 22, weight 800, letterSpacing 3",
+      "variants": [
+        {
+          "folder": "on-black",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "on-white",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "transparent-on-dark",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "transparent-on-light",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "screen-label",
+      "note": "Settings / Tasks header — fontSize 13, weight 700, letterSpacing 0.5, primary color",
+      "variants": [
+        {
+          "folder": "on-black",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "on-white",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "transparent-on-dark",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "transparent-on-light",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "hero-compact",
+      "note": "Recording header — fontSize 13, weight 800, letterSpacing 5.5",
+      "variants": [
+        {
+          "folder": "on-black",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "on-white",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "transparent-on-dark",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        },
+        {
+          "folder": "transparent-on-light",
+          "widths": [
+            800,
+            1600,
+            3200,
+            6400
+          ]
+        }
+      ]
+    }
+  ],
+  "folders": {
+    "trailSymbol": "export/trail-symbol/{gradient|on-black|on-white|transparent|master/...}",
+    "wordmark": "export/wordmark/{hero|sub-screen|screen-label|hero-compact}/{on-black|on-white|transparent-on-dark|transparent-on-light|...}"
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="400" viewBox="0 0 2400 400">
+  <defs>
+    <linearGradient id="tb-violet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <text
+    x="1200"
+    y="280"
+    text-anchor="middle"
+    font-family="SF Pro Rounded, system-ui, sans-serif"
+    font-weight="800"
+    font-size="220"
+    letter-spacing="26"
+  >
+    <tspan fill="#FFFFFF">TRAIL</tspan><tspan fill="url(#tb-violet)">BLAIZ</tspan>
+  </text>
+</svg>

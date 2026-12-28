@@ -1,0 +1,15 @@
+# Canonical legal docs live on the app API (301 before any local HTML).
+/privacy https://api.trailblaiz.me/privacy 301
+/privacy/ https://api.trailblaiz.me/privacy 301
+/privacy/index.html https://api.trailblaiz.me/privacy 301
+/terms https://api.trailblaiz.me/terms 301
+/terms/ https://api.trailblaiz.me/terms 301
+/terms/index.html https://api.trailblaiz.me/terms 301
+
+# Cloudflare Pages / Netlify: serve folder index for clean URLs
+/faq /faq/index.html 200
+/support /support/index.html 200
+/accessibility /accessibility/index.html 200
+/faq/ /faq/index.html 200
+/support/ /support/index.html 200
+/accessibility/ /accessibility/index.html 200

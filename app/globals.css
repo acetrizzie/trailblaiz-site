@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Design tokens — Trailblaiz marketing site
+  Tiers: primitive → semantic → component
+  Appearance preserved from pre-audit values.
+*/
+
+:root {
+  /* ── Primitive ── */
+  --color-ink-950: #07060a;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-violet-500: #a855f7;
+  --color-violet-600: #7c3aed;
+  --color-violet-400: #c4b5fd;
+  --color-indigo-600: #4f46e5;
+  --color-indigo-400: #818cf8;
+  --color-fuchsia-200: #f5d0fe;
+  --color-sky-400: #38bdf8;
+  --color-slate-50: #f8fafc;
+  --color-slate-400: #94a3b8;
+  --color-emerald-500: #10b981;
+  --color-emerald-300: #6ee7b7;
+  --color-amber-500: #f59e0b;
+  --color-amber-300: #fbbf77;
+  --color-red-500: #ef4444;
+
+  --space-1: 0.25rem; /* 4 */
+  --space-2: 0.5rem; /* 8 */
+  --space-3: 0.75rem; /* 12 */
+  --space-4: 1rem; /* 16 */
+  --space-5: 1.25rem; /* 20 */
+  --space-6: 1.5rem; /* 24 */
+  --space-8: 2rem; /* 32 */
+  --space-10: 2.5rem; /* 40 */
+  --space-12: 3rem; /* 48 */
+  --space-14: 3.5rem; /* 56 */
+  --space-16: 4rem; /* 64 */
+  --space-20: 5rem; /* 80 */
+  --space-24: 6rem; /* 96 */
+  --space-28: 7rem; /* 112 */
+  --space-36: 9rem; /* 144 */
+
+  --radius-sm: 0.375rem; /* 6 — md in tailwind */
+  --radius-md: 0.5rem; /* 8 — lg */
+  --radius-lg: 0.75rem; /* 12 — xl */
+  --radius-xl: 1rem; /* 16 — 2xl */
+  --radius-2xl: 1.5rem; /* 24 — 3xl */
+  --radius-full: 9999px;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-display: 3.25rem;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --shadow-inset-hairline: 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+  --shadow-inset-soft: 0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+  --shadow-card: 0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+    0 12px 40px rgba(0, 0, 0, 0.35);
+  --shadow-focus-accent: 0 0 0 2px rgba(168, 85, 247, 0.2);
+  --shadow-elevated: 0 25px 50px -12px rgba(0, 0, 0, 0.55);
+
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-overlay: 40;
+  --z-modal: 50;
+  --z-toast: 60;
+
+  --motion-fast: 150ms;
+  --motion-base: 250ms;
+  --motion-slow: 400ms;
+  --ease-default: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: ease-out;
+  --ease-in: ease-in;
+
+  /* ── Semantic ── */
+  --color-background: var(--color-ink-950);
+  --color-foreground: rgba(255, 255, 255, 0.92);
+  --color-text-primary: rgba(255, 255, 255, 0.95);
+  --color-text-secondary: rgba(255, 255, 255, 0.7);
+  --color-text-muted: rgba(255, 255, 255, 0.55);
+  --color-text-faint: rgba(255, 255, 255, 0.5); /* bumped from 0.45 for ≥4.5:1 on ink */
+  --color-text-disabled: rgba(255, 255, 255, 0.4);
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-subtle: rgba(255, 255, 255, 0.06);
+  --color-border-strong: rgba(255, 255, 255, 0.16);
+  --color-surface: rgba(255, 255, 255, 0.03);
+  --color-surface-raised: rgba(255, 255, 255, 0.04);
+  --color-surface-overlay: rgba(255, 255, 255, 0.06);
+  --color-surface-input: rgba(0, 0, 0, 0.35);
+  --color-accent: var(--color-violet-500);
+  --color-accent-strong: var(--color-violet-600);
+  --color-accent-soft: var(--color-fuchsia-200);
+  --color-success: var(--color-emerald-500);
+  --color-warning: var(--color-amber-500);
+  --color-danger: var(--color-red-500);
+  --color-link: rgba(167, 139, 250, 0.9); /* violet-400/90 */
+
+  --glow-violet: rgba(168, 85, 247, 0.22);
+  --glow-sky: rgba(56, 189, 248, 0.14);
+
+  /* ── Component ── */
+  --header-height: 4rem;
+  --content-max: 72rem; /* max-w-6xl */
+  --prose-max: 48rem; /* max-w-3xl */
+  --btn-height: 2.5rem;
+  --input-height: 2.5rem;
+  --radius-button: var(--radius-lg);
+  --radius-card: var(--radius-xl);
+  --radius-pill: var(--radius-full);
+  --radius-input: var(--radius-lg);
+}
+
+/*
+  Radius scale usage:
+  - tb-sm (6): nested logos in footer
+  - tb-md (8): logo marks, small chips
+  - tb-button/input (12): interactive controls
+  - tb-card (16): content cards, video frame
+  - tb-2xl (24): large feature cards
+  - tb-pill: badges, consent buttons
+*/
+
+.trailblaiz-waitlist-widget input::placeholder {
+  color: rgba(255, 255, 255, 0.38);
+}
+
+.trailblaiz-waitlist-widget input:focus {
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow: var(--shadow-focus-accent);
+}
+
+body {
+  background: radial-gradient(
+      1200px 800px at 70% 10%,
+      var(--glow-violet),
+      transparent 60%
+    ),
+    radial-gradient(900px 700px at 10% 30%, var(--glow-sky), transparent 55%),
+    var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+
+/* Elevation tiers (shadow tokens) */
+.elevation-resting { box-shadow: var(--shadow-inset-hairline); }
+.elevation-raised { box-shadow: var(--shadow-inset-soft); }
+.elevation-overlay { box-shadow: var(--shadow-card); }
+.elevation-modal { box-shadow: var(--shadow-elevated); }
+
+
+/* Shared button interaction states */
+.tb-btn {
+  transition: background-color var(--motion-fast) var(--ease-default), border-color var(--motion-fast) var(--ease-default), color var(--motion-fast) var(--ease-default),
+    transform var(--motion-fast) var(--ease-default), opacity var(--motion-fast) var(--ease-default), box-shadow var(--motion-fast) var(--ease-default);
+}
+.tb-btn:hover:not(:disabled) {
+  /* hover handled via Tailwind utility companions */
+}
+.tb-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.tb-btn:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.45);
+  outline-offset: 2px;
+}
+.tb-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+
+/*
+  Icon sizes (align to spacing scale):
+  - 16px (space-4): inline with text-sm
+  - 20px: default UI
+  - 28px (h-7): App Store badge mark
+  - 36px: header logo
+*/
+
+
+/* Modular type scale (~1.25 major third from 16px body) */
+.type-display { font-size: clamp(2.25rem, 4vw, var(--text-display)); line-height: 1.06; letter-spacing: -0.02em; font-weight: 600; }
+.type-h1 { font-size: var(--text-4xl); line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; }
+.type-h2 { font-size: clamp(1.5rem, 2.5vw, var(--text-3xl)); line-height: 1.25; letter-spacing: -0.015em; font-weight: 600; }
+.type-h3 { font-size: var(--text-xl); line-height: 1.35; font-weight: 600; }
+.type-body-lg { font-size: var(--text-lg); line-height: 1.6; }
+.type-body { font-size: var(--text-base); line-height: 1.6; }
+.type-small { font-size: var(--text-sm); line-height: 1.5; }
+.type-caption { font-size: var(--text-xs); line-height: 1.4; letter-spacing: 0.02em; font-weight: 600; }
+
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.5);
+  outline-offset: 2px;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

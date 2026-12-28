@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/privacy",
+      "destination": "https://api.trailblaiz.me/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy/",
+      "destination": "https://api.trailblaiz.me/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms",
+      "destination": "https://api.trailblaiz.me/terms",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms/",
+      "destination": "https://api.trailblaiz.me/terms",
+      "statusCode": 301
+    }
+  ]
+}

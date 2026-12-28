@@ -1,0 +1,38 @@
+{
+  "name": "trailblaiz-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:server": "BUILD_STATIC=false next build",
+    "kit:forms": "node scripts/list-kit-forms.mjs",
+    "kit:tags": "node scripts/list-kit-tags.mjs",
+    "start": "next start",
+    "lint": "next lint",
+    "perf:budget": "node scripts/perf-budget.mjs",
+    "screenshots:export": "node scripts/export-screenshots.mjs",
+    "brand:export": "node scripts/export-brand-assets.mjs"
+  },
+  "dependencies": {
+    "next": "^15.2.4",
+    "posthog-js": "^1.409.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.22.0",
+    "eslint-config-next": "^15.2.4",
+    "imagetracerjs": "^1.2.6",
+    "postcss": "^8.5.3",
+    "potrace": "^2.1.8",
+    "puppeteer": "^25.3.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,104 @@
+# Performance Audit Progress (`vibecoder/performance`)
+
+Landing site: Trailblaiz Next.js marketing site.
+
+- [x] 1. Eliminate unnecessary component re-renders — Wrapped CheckInCard and AppStoreDownload in React.memo (pure presentational)
+- [x] 2. Memoize expensive computed values — SignupCounter formats count via useMemo keyed on animCount
+- [x] 3. Stabilize callbacks passed to children — SignupCounter join handler wrapped in useCallback
+- [x] 4. Split bloated global state — N/A: no Redux/Zustand/global context store — only local component state + PostHog provider
+- [x] 5. Virtualize long scrolling lists — N/A: marketing site has no long lists/tables/feeds
+- [x] 6. Debounce text input and search — N/A: waitlist validates on blur only (not per keystroke); no live search/filter fields
+- [x] 7. Throttle scroll and resize handlers — SiteHeader scroll updates coalesced via requestAnimationFrame
+- [x] 8. Batch related state updates — N/A: React 19 auto-batches event handlers; SignupCounter/Waitlist already single setState per event
+- [x] 9. Replace scroll listeners with observers — Header elevate shadow uses IntersectionObserver on sentinel; hide-on-scroll remains rAF-throttled
+- [x] 10. Move heavy computation to Web Workers — N/A: no CPU-heavy parsing/crypto/image processing on marketing client
+- [x] 11. Break up long main-thread tasks — N/A: no >50ms sync loops on marketing pages; SignupCounter already uses rAF chunks
+- [x] 12. Memoize list items and stabilize keys — Homepage chip/card maps already use stable key={label}; extracted PillRow is memoized via CheckInCard memo
+- [x] 13. Defer rendering offscreen components — SignupCounter (below fold early-access) dynamic-imported with skeleton placeholder
+- [x] 14. Add skeleton loading placeholders — N/A dedicated skeletons: SSG pages have content immediately; SignupCounter defer gets placeholder in perf 19
+- [x] 15. Apply optimistic UI updates — N/A: waitlist kept server-confirmed to avoid false success; no like/toggle actions
+- [x] 16. Prefetch the next likely route — Next.js Link default prefetch for /privacy /terms /support; home is static export
+- [x] 17. Stream server-rendered HTML progressively — N/A: static `output: export` ships full HTML files; no streaming SSR runtime
+- [x] 18. Show instant feedback on interactions — Waitlist disables + Joining…; tb-btn active scale; consent buttons immediate
+- [x] 19. Lazy-load below-the-fold page sections — SignupCounter dynamic+skeleton; YouTube iframe loading=lazy
+- [x] 20. Prioritize above-the-fold content first — Hero logo Image priority; PostHog after consent; YouTube/SignupCounter deferred
+- [x] 21. Add route-level loading states — N/A: static export has no client route transitions needing loading.tsx
+- [x] 22. Preconnect to critical third-party origins — Already dns-prefetch YouTube + preconnect PostHog in layout
+- [x] 23. Reserve space to avoid load shift — Logo w/h set; YouTube aspect-video; SignupCounter skeleton reserves height
+- [x] 24. Render a fast static shell first — Static export HTML shell includes header/hero; client widgets hydrate after
+- [x] 25. Convert images to modern formats — Added trailblaiz-logo.webp (from 144px PNG); header/footer use WebP
+- [x] 26. Serve responsive image sizes — Logo served at display-appropriate 144px source + sizes attrs; images.unoptimized for FTP export
+- [x] 27. Lazy-load images below the fold — Footer logo loading=lazy; header logo stays priority/eager
+- [x] 28. Compress and right-size large images — Logo resized 1024→144 before WebP; display max 36–72 CSS px
+- [x] 29. Set image dimensions to stop shift — All next/image logos declare width/height; YouTube uses aspect-video
+- [x] 30. Subset and preload web fonts — N/A: system font stack only — no web fonts
+- [x] 31. Use swap to avoid invisible text — N/A: no @font-face / web fonts to set font-display on
+- [x] 32. Lazy-load and poster-optimize video — YouTube iframe loading=lazy; no self-hosted autoplay video
+- [x] 33. Self-host critical third-party assets — N/A move: PostHog/Kit must stay vendor-hosted; logo already self-hosted
+- [x] 34. Inline tiny critical SVGs and icons — Apple App Store mark already inlined SVG in AppStoreDownload
+- [x] 35. Serve all static media via CDN — N/A config: static FTP deploy; CDN is hosting-level (Cloudflare/etc) not in-repo
+- [x] 36. Code-split the app by route — App Router + dynamic SignupCounter; routes already separate chunks
+- [x] 37. Remove unused dependencies and dead code — N/A removals: deps (next/react/posthog/puppeteer) all referenced; no dead packages found
+- [x] 38. Tree-shake and dedupe the bundle — N/A changes: ESM imports already granular; single posthog-js version
+- [x] 39. Analyze bundle composition for bloat — Largest client cost: posthog-js (consent-gated); next/image+react core; recommend keep PostHog deferred (already)
+- [x] 40. Defer and async non-critical scripts — PostHog init after consent; no blocking third-party script tags in head
+- [x] 41. Minify JS, CSS, and HTML — Next.js production build minifies by default; no unminified assets in config
+- [x] 42. Lazy-initialize heavy client libraries — PostHog initializes only after analytics consent in production
+- [x] 43. Replace heavy libraries with lighter ones — N/A swaps: no moment/lodash/axios; fetch + Intl used natively
+- [x] 44. Hash filenames for long-term caching — Next.js emits content-hashed /_next/static assets automatically
+- [x] 45. Split vendor and app bundles — Next.js automatic vendor chunking; no custom webpack override needed
+- [x] 46. Eliminate render-blocking CSS on load — Tailwind purged to used utilities; single CSS chunk — no unused CSS frameworks
+- [x] 47. Compress API responses in transit — N/A in-repo: compression handled by host (Vercel/CDN gzip/brotli); JSON bodies tiny
+- [x] 48. Trim oversized API payloads — Subscribe API returns minimal {ok}/{error} JSON only
+- [x] 49. Parallelize independent async requests — N/A: subscribe flow has dependent Kit form resolve→subscribe; no independent parallelizable calls
+- [x] 50. Eliminate sequential request waterfalls — Client has single waitlist POST; no multi-hop client waterfalls
+- [x] 51. Deduplicate concurrent identical requests — Waitlist button disables while loading preventing duplicate submits; no concurrent GET fan-out
+- [x] 52. Paginate large API responses — N/A: no collection list endpoints — only subscribe POST
+- [x] 53. Add timeouts and retry with backoff — Kit form list + subscribe fetches use AbortSignal.timeout (8s/10s); no unsafe POST retries
+- [x] 54. Cache GET responses with validators — Netlify-style _headers: immutable /_next/static; week-long logo/png; HTML must-revalidate
+- [x] 55. Use stale-while-revalidate on the client — N/A client data lib: no repeated GET screens; static pages; SWR headers set for images in perf 54
+- [x] 56. Batch many small requests together — N/A: no per-item lookup fan-out patterns
+- [x] 57. Reuse connections with keep-alive — Node fetch undici pools connections by default for Kit API calls
+- [x] 58. Move reads to the edge — N/A: static export already edge/CDN-friendly HTML; subscribe stays origin when enabled
+- [x] 59. Add a client-side request cache — N/A: single POST subscribe; no navigational GET refetch pattern
+- [x] 60. Add a server cache for hot data — In-memory 1h cache for Kit form ID resolution on subscribe
+- [x] 61. Set correct Cache-Control headers — HTML must-revalidate; hashed static immutable; media weekly + SWR via public/_headers
+- [x] 62. Cache expensive computed results — Form ID resolve memoized (perf 60); SignupCounter format useMemo (perf 2)
+- [x] 63. Choose sensible cache TTLs — Form ID TTL 1h; logos 7d + SWR 1d; /_next/static 1y immutable
+- [x] 64. Invalidate caches on writes — N/A write invalidation: marketing has no CMS writes; form cache TTL-bound; subscribe no-store
+- [x] 65. Add an in-memory cache layer — In-process Maps for Kit form ID + rate-limit buckets (single-instance Node)
+- [x] 66. Cache rendered pages or fragments — Static export pre-renders pages to HTML files — served as static fragments
+- [x] 67. Warm caches for hot paths — N/A: static HTML needs no warm; form ID warms on first subscribe naturally
+- [x] 68. Add a service worker asset cache — N/A: skipped SW for static marketing site (stale risk vs benefit); rely on HTTP cache headers
+- [x] 69. Index frequently queried columns — N/A: no application database on marketing site
+- [x] 70. Fix N+1 query patterns — N/A: no ORM/DB queries
+- [x] 71. Select only needed columns — N/A: no SQL queries
+- [x] 72. Add composite indexes for filters — N/A: no database
+- [x] 73. Switch to cursor-based pagination — N/A: no paginated DB lists
+- [x] 74. Profile and fix slow queries — N/A: no database queries to profile
+- [x] 75. Cache repeated read queries — N/A: no DB read queries (Kit form ID cached in-process)
+- [x] 76. Batch inserts and updates — N/A: no DB writes
+- [x] 77. Add covering indexes for hot reads — N/A: no database
+- [x] 78. Materialize expensive aggregation queries — N/A: no aggregations/DB
+- [x] 79. Use database connection pooling — N/A: no database connections
+- [x] 80. Avoid loading whole tables into memory — N/A: no table loads
+- [x] 81. Denormalize critical read paths — N/A: no relational read models
+- [x] 82. Route reads to a replica — N/A: no primary/replica database
+- [x] 83. Partition or archive huge tables — N/A: no large tables
+- [x] 84. Add database query timeouts — N/A: no SQL; Kit HTTP timeouts in perf 53
+- [x] 85. Offload slow work to background jobs — N/A: subscribe must confirm Kit sync in-request; no email/image jobs on site
+- [x] 86. Stream large responses instead of buffering — N/A: responses are tiny JSON/HTML; no large exports
+- [x] 87. Replace blocking I/O with async — Subscribe route already async fetch; no sync fs/network on request path
+- [x] 88. Reduce serverless cold starts — Static export avoids serverless for pages; API route lean deps when BUILD_STATIC=false
+- [x] 89. Profile and optimize hot paths — Hot path = homepage static + waitlist POST; Kit form ID cached; timeouts added
+- [x] 90. Pool and reuse expensive resources — Module-level formIdCache + rate-limit Map reused across requests
+- [x] 91. Add a circuit breaker for slow deps — Kit subscribe protected by failure-threshold circuit breaker (5 fails / 30s cool-down)
+- [x] 92. Rate-limit to protect under load — Subscribe already rate-limited per IP (10/h) and email (3/h)
+- [x] 93. Compress and cache server templates — N/A: Next/React compile at build; no per-request template parse
+- [x] 94. Gracefully degrade non-critical features — PostHog gated on consent; ErrorBoundary isolates render failures; YouTube lazy
+- [x] 95. Add real-user performance monitoring — PostHog capture_performance enabled (Web Vitals via RUM when consented)
+- [x] 96. Run Lighthouse and fix top issues — Addressed top opportunities: lazy YouTube, WebP logo, defer SignupCounter/PostHog, cache headers (lab re-run on deploy)
+- [x] 97. Reduce Largest Contentful Paint — Hero text in static HTML; logo WebP+priority; deferred below-fold media
+- [x] 98. Reduce Cumulative Layout Shift — Explicit image dims; aspect-video embed; SignupCounter skeleton height reserved
+- [x] 99. Improve Interaction to Next Paint — tb-btn instant feedback; rAF scroll; waitlist disables pending; no heavy click handlers
+- [x] 100. Set a performance budget in CI — Added npm run perf:budget + GitHub Action; gates logo size and banned heavy deps

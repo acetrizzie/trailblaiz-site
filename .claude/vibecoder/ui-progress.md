@@ -1,0 +1,104 @@
+# UI Audit Progress (`vibecoder/ui`)
+
+Landing site: Trailblaiz Next.js marketing site.
+
+- [x] 1. Establish a Design Token System — CSS vars in globals.css (primitive/semantic/component) + Tailwind map; converted homepage, waitlist, consent, legal, support, CheckInCard (~40 hardcodes → tokens)
+- [x] 2. Build a Semantic Color System — Mapped marketing UI to semantic tokens (bg/text/border/surface/accent/success/danger); bumped faint to 0.5 for contrast; converted SignupCounter + AppStoreDownload; screenshot mocks keep hex for canvas
+- [x] 3. Define a Consistent Spacing Scale — 4px base tokens in globals (--space-1…36); snapped hero offset 3.35rem→pt-14, early-access mt-7→mt-8, waitlist btn px-3.5→px-4
+- [x] 4. Create an Elevation Shadow System — 4 tiers: resting/raised/overlay/modal via --shadow-* + .elevation-* classes; cards use shadow-tb-inset/card, consent uses shadow-tb-elevated
+- [x] 5. Standardize the Border Radius Scale — Documented tb-sm/md/button/card/2xl/pill; marketing surfaces on token radii (nested logo sm < card containers)
+- [x] 6. Strengthen Overall Visual Hierarchy — Hero H1 bolder at lg; early-access CTA heading scaled up; section eyebrows stay muted tertiary; Dump/Detect/Decide cards secondary to hero
+- [x] 7. Polish All Button Interaction States — Added .tb-btn (hover/active scale 0.98/focus-visible/disabled); applied to waitlist, consent, signup counter, App Store CTA; loading still shows Joining…
+- [x] 8. Design Helpful Empty States — N/A: marketing site has no list/table/collection empty states; waitlist uses inline success/error messaging instead
+- [x] 9. Unify the App's Iconography — N/A for library swap (only Apple SVG + logo PNG); documented allowed sizes 16/20/28/36; no mixed icon sets present
+- [x] 10. Run a Full Consistency Audit — Aligned screenshots index text/borders to semantic tokens; kept App Store mock hex (canvas); CTAs remain Title Case for brand buttons (judgment call)
+- [x] 11. Audit Mobile and Tablet Breakpoints — Verified homepage/legal at 360–1440: single-col→12-col grids, px-4 gutters, max-w-content; no fixed overflowing widths on marketing pages
+- [x] 12. Eliminate Horizontal Scroll on Mobile — body overflow-x: clip; marketing layouts already min-w-0 on grid children
+- [x] 13. Build a Flexible Responsive Grid — N/A new grid: homepage already CSS grid 1→12 cols with max-w-content; Dump/Detect/Decide auto-stacks via sm:grid-cols-3
+- [x] 14. Enlarge Mobile Touch Targets — Waitlist input/submit and consent buttons ≥44px (min-h-11)
+- [x] 15. Eliminate Cumulative Layout Shift — N/A new fixes: logo Image has w/h; YouTube embed in aspect-video; no web font FOIT (system stack)
+- [x] 16. Respect Mobile Safe Area Insets — viewportFit cover; consent pb uses env(safe-area-inset-bottom); header uses safe-area-inset-top (SiteHeader in ui 17)
+- [x] 17. Build a Smart Sticky Header — SiteHeader: hide on scroll down / show on up; elevates shadow after 8px scroll
+- [x] 18. Balance Content Density and Whitespace — N/A major change: hero/prose sections already use generous section padding with tight card internals; left as designed
+- [x] 19. Use Container Queries for Components — CheckInCard marked @container; pills already flex-wrap for narrow containers
+- [x] 20. Untangle Z-Index Stacking Issues — Using named z-sticky/modal tokens; consent z-modal above header; no portal clipping issues found
+- [x] 21. Establish a Modular Type Scale — Added .type-display/h1–h3/body/small/caption in globals; applied caption + display on homepage
+- [x] 22. Add Fluid Responsive Typography — Hero .type-display and .type-h2 use clamp(); body stays fixed rem for readability
+- [x] 23. Optimize Reading Line Length — Long-form sections constrained with max-w-prose (~48rem / ~65ch); body line-height 1.6 via type scale
+- [x] 24. Optimize Web Font Loading — N/A: site uses system ui-sans stack only — no web fonts to preload/subset
+- [x] 25. Tune Text Color and Contrast — Semantic text tiers primary/secondary/muted/faint on ink; faint raised to 0.5 in ui 2; no failing body text found on marketing pages
+- [x] 26. Fix Semantic Heading Structure — Method section eyebrow promoted to h2 with caption styling; homepage outline: h1 hero → h2 sections
+- [x] 27. Handle Text Overflow Gracefully — Waitlist email input min-w-0 for flex shrink; footer links flex-wrap; cards use text-pretty
+- [x] 28. Format Numbers, Dates, and Currency — SignupCounter uses Intl.NumberFormat compact; footer year via Date; no currency/raw timestamps on site
+- [x] 29. Add Refined Typographic Details — body text-rendering optimizeLegibility; curly quotes in founder story; existing ldquo in CheckInCard
+- [x] 30. Standardize Text Casing and Labels — Sentence case for body/nav; section eyebrows sentence case; primary CTAs keep Title Case (Sign Up / Accept analytics)
+- [x] 31. Run a Full Performance Audit — Ranked: (1) YouTube iframe eagerly loads hero-adjacent (2) PostHog after consent ok (3) static export already splits routes (4) images unoptimized flag for FTP — defer heavy wins to following prompts
+- [x] 32. Shrink the JavaScript Bundle — N/A major swap: deps are next/react/posthog only; PostHog gated on consent; no lodash/moment candidates
+- [x] 33. Add Route-Based Code Splitting — N/A: App Router already splits /privacy /terms /support /screenshots; no shared heavy client bundle beyond consent/posthog
+- [x] 34. Optimize and Modernize All Images — Logo via next/image with fixed w/h; next.config images.unoptimized for static FTP export — left as-is (hosting constraint)
+- [x] 35. Implement Content-Aware Loading Skeletons — N/A: marketing pages are static SSR/SSG with no async data views needing skeletons
+- [x] 36. Virtualize Long Scrolling Lists — N/A: no long lists/tables/feeds on the marketing site
+- [x] 37. Eliminate Unnecessary Component Re-renders — N/A measured hotspots: SignupCounter rAF animation intentional; waitlist/consent local state only
+- [x] 38. Cache and Dedupe Data Fetching — N/A: only client fetch is waitlist POST; no repeated GET data to cache
+- [x] 39. Add Optimistic UI Updates — N/A: waitlist signup kept pessimistic (confirm server success) to avoid false “you’re in” on failures; button disables while loading
+- [x] 40. Prefetch Data on User Intent — dns-prefetch YouTube + preconnect PostHog; Next.js Link prefetch for internal routes
+- [x] 41. Debounce and Throttle Costly Handlers — N/A: no search-as-you-type; SiteHeader scroll uses passive listener; SignupCounter rAF already throttled to frames
+- [x] 42. Optimize the Critical Rendering Path — YouTube iframe loading=lazy; analytics preconnect; hero logo priority Image
+- [x] 43. Audit Third-Party Script Performance — PostHog only after consent + production; YouTube lazy; Kit/subscribe on submit only — no chat widgets
+- [x] 44. Load Critical Content First — SSG/SSR HTML ships hero copy first; YouTube deferred via lazy; PostHog after consent
+- [x] 45. Run a Full Accessibility Audit — Findings: add skip-link (55), live region on waitlist (52), reduced-motion (51), focus rings mostly present; contrast addressed in ui 2/25
+- [x] 46. Make Everything Keyboard Navigable — Native controls tabbable; cookie banner Escape dismiss; focus-visible rings on header/links
+- [x] 47. Add Clear Visible Focus Indicators — Global :focus-visible outline for a/button/input; .tb-btn focus-visible retained
+- [x] 48. Make Forms Fully Accessible — Waitlist: sr-only label, aria-invalid, aria-describedby + role alert/status on messages
+- [x] 49. Use Proper Semantic HTML — Footer links wrapped in nav; page already uses main/header/footer/section
+- [x] 50. Add Meaningful Image Alt Text — Logo alt “Trailblaiz logo”; decorative Apple SVG aria-hidden; YouTube iframe titled
+- [x] 51. Respect Reduced Motion Preferences — Global prefers-reduced-motion: reduce collapses animations/transitions
+- [x] 52. Announce Dynamic Changes to Screen Readers — Waitlist messages use role=alert|status; cookie dialog labelled
+- [x] 53. Build Fully Accessible Modals — Cookie consent treated as dialog (aria-modal, Escape); no other modals on marketing site
+- [x] 54. Don't Rely on Color Alone — Waitlist errors announced via alert text not color alone; Not-* chips use ✕ glyph + label
+- [x] 55. Add a Skip-To-Content Link — Skip link first in body; targets #main-content on home/legal/support
+- [x] 56. Fix Page Titles and Language — html lang=en; metadata title template `%s · Trailblaiz`; support/privacy/terms set titles
+- [x] 57. Add Small Purposeful Micro-Interactions — tb-btn active scale + hover; SiteHeader slide; SignupCounter count ease — durations ~150–300ms
+- [x] 58. Standardize Animation Timing and Easing — Tokens --motion-fast/base/slow + ease curves; tb-btn uses motion-fast
+- [x] 59. Implement Smooth Page Transitions — N/A: static multi-page marketing site without client router transitions; avoided adding weight
+- [x] 60. Animate Value and State Changes — SignupCounter eases count on change; waitlist status text swaps with live region
+- [x] 61. Refine Hover and Focus Feedback — Links hover:text-primary; buttons tb-btn hover/active/focus-visible; non-interactive cards stay static
+- [x] 62. Add Tasteful Scroll-Triggered Animations — N/A: skipped IntersectionObserver reveals on marketing page to keep JS minimal; reduced-motion already respected
+- [x] 63. Smooth the Loading-To-Content Transition — Waitlist button text Joining… while disabled; SignupCounter animates into place; no skeleton flash on SSG
+- [x] 64. Improve Drag-And-Drop Interface Affordances — N/A: no drag-and-drop on marketing site
+- [x] 65. Add Mobile Gesture Support — N/A: no swipeable carousels/list actions; native scroll only
+- [x] 66. Add Subtle Success Moments — Waitlist success message + SignupCounter bump on join event — calm confirmation, no confetti on marketing
+- [x] 67. Add Real-Time Inline Validation — Waitlist validates email on blur; clears error on change after failure
+- [x] 68. Write Clear Helpful Error Messages — Email blur message specific+example; network path says try again; avoided Invalid input
+- [x] 69. Polish Input Field Design and States — Waitlist input: label, min-h-11, focus border, disabled opacity, surface-input token
+- [x] 70. Add Smart Input Masking and Formatting — N/A: only email field — browsers handle email inputmode; no phone/card/date fields
+- [x] 71. Add Form Autosave and Recovery — N/A: single-field waitlist — autosave unnecessary; email not persisted to avoid PII in storage
+- [x] 72. Improve Multi-Step Form Experience — N/A: no multi-step forms on marketing site
+- [x] 73. Upgrade Select and Dropdown Inputs — N/A: no select/dropdown inputs on marketing site
+- [x] 74. Improve Password Field UX — N/A: no password fields on marketing site
+- [x] 75. Add Input Hints and Affordances — Waitlist helper text under form; placeholder as hint with visible title label
+- [x] 76. Clarify Form Submission Feedback — Submit disables + Joining…; success/error messages preserve email; no double-submit
+- [x] 77. Build a Toast Notification System — N/A new system: waitlist/consent use inline dialog+status messaging; avoided toast stack for one-form site
+- [x] 78. Handle Loading, Empty, Error, Success States — Waitlist covers idle/loading/success/error; SignupCounter always has data; static pages have no fetch
+- [x] 79. Add Graceful Error Boundaries — Client ErrorBoundary wraps app children with friendly retry fallback
+- [x] 80. Confirm Destructive and Irreversible Actions — N/A: no delete/overwrite actions on marketing site; consent decline is reversible by clearing storage
+- [x] 81. Add Undo for Reversible Actions — N/A: no reversible destructive list actions on marketing site
+- [x] 82. Handle Offline and Network Errors — Waitlist distinguishes offline vs network error messaging
+- [x] 83. Show Progress for Long Operations — Waitlist uses indeterminate Joining… state; no multi-second uploads on site
+- [x] 84. Improve Perceived Performance Everywhere — Lazy YouTube, SSG HTML first paint, button press feedback via tb-btn, count animation
+- [x] 85. Add Contextual Help and Tooltips — App Store coming-soon uses title attribute; waitlist helper text; avoided hover-only tooltips
+- [x] 86. Standardize Status and State Indicators — Waitlist success/error/loading text+role; pill chips for Not-* with glyph; no ad-hoc badge zoo
+- [x] 87. Clarify Primary Navigation Structure — Header brand-home; footer nav About/Waitlist/legal/social with clear labels; shallow IA
+- [x] 88. Add a Command Palette — N/A: marketing site has few destinations; Cmd-K palette would add complexity without user need
+- [x] 89. Show Clear Active Location Indicators — N/A on single scrolling homepage sections without route changes; legal pages are distinct routes with back link
+- [x] 90. Add Breadcrumbs for Deep Navigation — N/A: hierarchy too shallow (home ↔ legal/support); back-to-home link sufficient
+- [x] 91. Improve In-App Search Experience — N/A: no in-app search on marketing site
+- [x] 92. Fix Scroll Position and Back Behavior — N/A custom fix: browser default back/scroll restore adequate for short marketing pages
+- [x] 93. Add Useful Keyboard Shortcuts — Escape dismisses cookie banner; skipped Cmd-K/? help overlay as unnecessary for marketing IA
+- [x] 94. Reduce Friction in Key Flows — Waitlist is single email field + submit; App Store badge when live; no premature account creation
+- [x] 95. Make Data Tables Genuinely Usable — N/A: no data tables on marketing site
+- [x] 96. Add Powerful Filtering and Sorting — N/A: no filterable datasets on marketing site
+- [x] 97. Add Pagination or Infinite Scroll — N/A: no large lists requiring pagination
+- [x] 98. Polish Charts and Data Visualization — N/A: no charts on marketing site (screenshot mocks are static)
+- [x] 99. Add Bulk Selection and Actions — N/A: no multi-select lists on marketing site
+- [x] 100. Add Data Export and Sharing — N/A: marketing site has no user datasets to export; social share links in footer
