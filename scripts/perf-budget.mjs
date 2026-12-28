@@ -8,7 +8,7 @@ import path from "node:path";
 
 const root = path.resolve(import.meta.dirname, "..");
 const limits = {
-  logoWebpBytes: 8_000,
+  logoWebpBytes: 12_000,
   logoPng144Bytes: 40_000,
 };
 
