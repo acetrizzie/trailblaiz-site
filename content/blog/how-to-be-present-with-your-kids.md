@@ -26,7 +26,7 @@ takeaways:
 midCta:
   eyebrow: Before you sit down on the floor
   headline: Say what's still at work, then be with your kids
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what's still replaying from work before you sit down with your kids. It remembers who you are and shows you what keeps coming up, so you can come into the room feeling a little lighter.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Say what's still replaying from work before you sit down with your kids. It remembers who you are and shows you what keeps coming up, so you can come into the room feeling a little lighter.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/how-to-be-present-with-your-kids-hero-v1.webp"
 ogImage: "/blog/how-to-be-present-with-your-kids-hero-v1.jpg"
@@ -111,7 +111,7 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 If this happens most nights, the useful thing isn't a longer entry. It's seeing the pattern.
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out in the car, on a short walk, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can talk it out in the car, on a short walk, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
 You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you have somewhere to set the day down before you join your kids. If the pattern is that you're on the floor with your kids while your head is still at work, seeing that is more useful than another unread note.
 

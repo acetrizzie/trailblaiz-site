@@ -26,7 +26,7 @@ takeaways:
 midCta:
   eyebrow: More than what you provide
   headline: Say what you're carrying, and remember who you are
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what's on your mind on the days when what you give never feels like enough. It remembers who you are and shows you the patterns behind that feeling, so you don't have to hold it all in your head.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Say what's on your mind on the days when what you give never feels like enough. It remembers who you are and shows you the patterns behind that feeling, so you don't have to hold it all in your head.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/when-your-worth-depends-on-what-you-provide-hero-v1.webp"
 ogImage: "/blog/when-your-worth-depends-on-what-you-provide-hero-v1.jpg"
@@ -95,7 +95,7 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 ## Remembering who you are beyond what you give
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
 You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you have a record of more than what you got done. If the pattern is that you keep feeling like a failure even in weeks when you gave a lot, seeing that is more useful than another unread note. And it can help you notice the moments where you felt like yourself, not just the provider.
 

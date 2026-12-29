@@ -14,10 +14,10 @@ export const faqItems: FaqItem[] = [
     id: "what-is-trailblaiz",
     question: "What is Trailblaiz?",
     answerText:
-      "Trailblaiz is the smart journal for ambitious men carrying too much, with a community coming. Say what's on your mind, and it turns that into your next move, rooted in your why.",
+      "Trailblaiz is the smart voice journal for ambitious men carrying too much, with a community coming. Say what's on your mind, and it turns that into your next move, rooted in your why.",
     answer: (
       <p>
-        Trailblaiz is the smart journal for ambitious men carrying too much,
+        Trailblaiz is the smart voice journal for ambitious men carrying too much,
         with a community coming. Say what&apos;s on your mind, and it turns that into your next
         move, rooted in your why.
       </p>

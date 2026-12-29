@@ -26,7 +26,7 @@ takeaways:
 midCta:
   eyebrow: Before showtime
   headline: Say the day out loud before you walk through the front door
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Use the few minutes in the car to say what's still with you. It remembers who you are and shows you what keeps coming up, so you can walk through the front door feeling a little lighter.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Use the few minutes in the car to say what's still with you. It remembers who you are and shows you what keeps coming up, so you can walk through the front door feeling a little lighter.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/how-to-switch-off-after-work-hero-v1.webp"
 ogImage: "/blog/how-to-switch-off-after-work-hero-v1.jpg"
@@ -99,7 +99,7 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 "Turn off" is a strong phrase for a tired evening. You don't have to shut everything down. You need enough room to arrive.
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out in the parked car, on a short walk, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can talk it out in the parked car, on a short walk, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
 You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you can get the leftover thoughts out of your head before you walk in. If the pattern is that work is still with you in the driveway, seeing that is more useful than another unread note.
 

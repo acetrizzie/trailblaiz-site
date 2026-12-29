@@ -25,7 +25,7 @@ takeaways:
 midCta:
   eyebrow: Skip the blank page
   headline: Talk it out on a walk instead of staring at a blank page
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Skip the blank page and talk on a walk. It remembers who you are and shows you what keeps coming up, so you can get your thoughts out without writing them down.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Skip the blank page and talk on a walk. It remembers who you are and shows you what keeps coming up, so you can get your thoughts out without writing them down.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/journaling-for-dads-hero-v2.webp"
 ogImage: "/blog/journaling-for-dads-hero-v2.jpg"
@@ -120,7 +120,7 @@ That's different from collecting entries for their own sake. A pile of notes can
 
 If you're looking for a journaling app for busy dads, look for one that lets you talk, doesn't punish a missed day, and gives you something useful back.
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can speak or type a reflection. It captures what you say, remembers who you are, and gives you a structured insight that helps you see your patterns. It's made for walking and talking, and it also works if you'd rather stay on the couch. Absence of entries never breaks it, so there's no streak to protect.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can speak or type a reflection. It captures what you say, remembers who you are, and gives you a structured insight that helps you see your patterns. It's made for walking and talking, and it also works if you'd rather stay on the couch. Absence of entries never breaks it, so there's no streak to protect.
 
 It's on the iPhone App Store, with a 7-day free trial. Pro is $119.99 a year. Google Play coming in 2027.
 
