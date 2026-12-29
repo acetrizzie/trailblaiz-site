@@ -49,6 +49,8 @@ Presence after work is rarely about wanting it more. Most dads already want it. 
 
 So the useful question is smaller than "how do I become a different father tonight?" It's this: what's still with me, and can I set it down long enough to be here?
 
+Sometimes being present is a choice made years ahead of time. In July 2025, UFC fighter Dustin Poirier announced he would retire after his next fight, while still ranked among the top lightweights. He told NBC News, "I want to be there for my family for the long run," and said he wanted to watch his daughter get married and always be there for her, "not just physically, but mentally, too." Most dads won't retire from anything to make that choice. But the ordinary version happens every evening: deciding that being there means more than being in the room, and setting down whatever is still pulling your attention away from the kid in front of you.
+
 That sits close to [being a good provider and a present father](/blog/provider-and-present/). The habits that help you get the work done can stay switched on after you're home. Providing isn't the problem. Losing the evening to work mode is the part worth noticing.
 
 ## The phone isn't always the real problem

@@ -51,6 +51,8 @@ That's the difference between waiting for your head to quiet down and giving it 
 
 This is close to [being a good provider and a present father](/blog/provider-and-present/). The habits that help you handle the workday can stay switched on after you've parked. The goal isn't to care less about the work. It's to stop carrying all of it through the door.
 
+One of the oldest stories about this comes from Book 6 of Homer's Iliad. The Trojan warrior Hector comes home from battle to say goodbye to his wife and infant son. The baby shrinks back, frightened by his father's bronze helmet and its crest of horsehair. So Hector takes the helmet off and sets it on the ground before he picks his son up. It's a small gesture, and a familiar one. The armor that belongs to the fight doesn't belong in the moment with your child. Your version might be a laptop bag, a work phone, or the tone you used in the last meeting. Setting it down, even for a few minutes in the car, is how you walk in as dad.
+
 ## How to mentally transition from work to home
 
 A mental transition is a small change of mode, not a personality change. You're still you. You're just no longer in the middle of the workday.
