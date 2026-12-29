@@ -77,7 +77,7 @@ export function ArticleCta({ articleSlug }: { articleSlug: string }) {
           id="article-cta-heading"
           className="mt-2 text-balance text-2xl font-semibold tracking-tight text-primary"
         >
-          The smart journal for ambitious men carrying too much.
+          The smart voice journal for ambitious men carrying too much.
         </h2>
         <p className="mt-3 max-w-2xl text-pretty text-base leading-relaxed text-secondary">
           Say what&apos;s on your mind. Trailblaiz remembers who you are and shows you the patterns you keep circling, so you don&apos;t have to carry it all in your head.

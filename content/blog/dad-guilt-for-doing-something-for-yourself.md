@@ -26,7 +26,7 @@ takeaways:
 midCta:
   eyebrow: Before the guilt talks you out of it
   headline: Say what's weighing on you, then take the hour
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what's making you feel guilty about taking time for yourself. It remembers who you are and shows you the patterns that keep coming up, so you can take that hour with a lighter mind.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Say what's making you feel guilty about taking time for yourself. It remembers who you are and shows you the patterns that keep coming up, so you can take that hour with a lighter mind.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/dad-guilt-for-doing-something-for-yourself-hero-v1.webp"
 ogImage: "/blog/dad-guilt-for-doing-something-for-yourself-hero-v1.jpg"
@@ -103,7 +103,7 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 ## Setting the guilt down, one small hour at a time
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
 You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, which gives you a place to say the guilt out loud and put some of it down. If the pattern is that you keep talking yourself out of the things that refill you, seeing that is more useful than another unread note.
 

@@ -89,7 +89,7 @@ export default function HomePage() {
                   Keep your ambitions. Don&apos;t lose your joy.
                 </h1>
                 <p className="mt-5 w-full text-pretty text-lg font-medium leading-relaxed text-primary/90 sm:text-xl">
-                  Trailblaiz is the smart journal for ambitious men carrying too
+                  Trailblaiz is the smart voice journal for ambitious men carrying too
                   much. Dump what&apos;s on your mind, see your patterns, and
                   walk away clearer.
                 </p>
@@ -500,7 +500,7 @@ export default function HomePage() {
       <section id="early-access" className="py-14 sm:py-20">
         <div className="mx-auto w-full max-w-content px-4">
           <h2 className="text-balance text-2xl font-semibold tracking-tight text-primary sm:text-3xl lg:text-[clamp(1.875rem,2.4vw,2.25rem)]">
-            The smart journal for ambitious men carrying too much.
+            The smart voice journal for ambitious men carrying too much.
           </h2>
           <p className="mt-3 max-w-2xl text-pretty text-secondary">
             Say what&apos;s on your mind out loud, and walk away a little lighter.

@@ -26,7 +26,7 @@ takeaways:
 midCta:
   eyebrow: When the house finally goes quiet
   headline: Say what you actually need, then choose something for you
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. When the house goes quiet, say out loud what you need from your free time. It remembers who you are and shows you the patterns in how you've spent your free time and what helped you rest.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. When the house goes quiet, say out loud what you need from your free time. It remembers who you are and shows you the patterns in how you've spent your free time and what helped you rest.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/free-time-doing-nothing-or-something-productive-hero-v1.webp"
 ogImage: "/blog/free-time-doing-nothing-or-something-productive-hero-v1.jpg"
@@ -99,7 +99,7 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 ## Letting free time give something back
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
 You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you can hear what you actually need without trying to keep it all in your head. If the pattern is that your free hours keep disappearing into scrolling, seeing that is more useful than another unread note. And if the evenings you enjoyed keep having something in common, it can help you see that too.
 

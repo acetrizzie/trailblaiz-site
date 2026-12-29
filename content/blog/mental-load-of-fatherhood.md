@@ -24,7 +24,7 @@ takeaways:
 midCta:
   eyebrow: Put the list down
   headline: Set down the mental load without flipping back through old notebooks
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what's been circling, out loud, on a short walk. It remembers who you are and shows you the patterns you keep coming back to, so you don't have to reread old pages to see them.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Say what's been circling, out loud, on a short walk. It remembers who you are and shows you the patterns you keep coming back to, so you don't have to reread old pages to see them.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/mental-load-of-fatherhood-hero-v2.webp"
 ogImage: "/blog/mental-load-of-fatherhood-hero-v2.jpg"
@@ -103,7 +103,7 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 ## How Trailblaiz helps with the load you don't say out loud
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a short walk, or type if you'd rather stay on the couch.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can talk it out on a short walk, or type if you'd rather stay on the couch.
 
 It's built around the three places traditional journaling tends to fail. There's no blank page, because you can just say what's on your mind. There's no streak to break when life gets busy, and absence of entries never breaks it. And you never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you have less to keep track of by yourself.
 

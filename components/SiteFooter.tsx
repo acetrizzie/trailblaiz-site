@@ -17,7 +17,7 @@ export function SiteFooter() {
             <BrandMark size={28} className="shrink-0" />
           </Link>
           <div className="text-sm text-muted">
-            <p>© {new Date().getFullYear()} Trailblaiz · The smart journal for ambitious men carrying too much.</p>
+            <p>© {new Date().getFullYear()} Trailblaiz · The smart voice journal for ambitious men carrying too much.</p>
             <p className="mt-1">Google Play coming in 2027.</p>
           </div>
         </div>

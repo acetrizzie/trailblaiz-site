@@ -16,7 +16,7 @@ relatedSlugs:
 midCta:
   eyebrow: Say it, don't write it
   headline: Speak these prompts out loud and walk away lighter
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Answer one of these prompts out loud while you walk. It remembers who you are and shows you the patterns across what you've said, so you don't have to write anything to hear yourself clearly.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Answer one of these prompts out loud while you walk. It remembers who you are and shows you the patterns across what you've said, so you don't have to write anything to hear yourself clearly.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/journal-prompts-for-dads-hero-v2.webp"
 ogImage: "/blog/journal-prompts-for-dads-hero-v2.jpg"
@@ -118,6 +118,6 @@ If you think of something you want to do, keep it small. Send the message. Put t
 
 If nothing shows up, that's fine. You still got the thought out of your head and into words.
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can speak or type what's on your mind. It remembers who you are and shows you your patterns, so you can hear yourself more clearly. It's on the iPhone App Store with a 7-day free trial. For how it works, see the [FAQ](/faq/) or the [Trailblaiz homepage](/). The founder story is on [Acie Tran's author page](/author/acie-tran/).
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can speak or type what's on your mind. It remembers who you are and shows you your patterns, so you can hear yourself more clearly. It's on the iPhone App Store with a 7-day free trial. For how it works, see the [FAQ](/faq/) or the [Trailblaiz homepage](/). The founder story is on [Acie Tran's author page](/author/acie-tran/).
 
 If you want the longer version of why talking counts, go back to [journaling for dads](/blog/journaling-for-dads/).

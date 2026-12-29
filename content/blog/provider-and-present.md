@@ -24,7 +24,7 @@ takeaways:
 midCta:
   eyebrow: Before you walk in
   headline: Unload work mode on a 10-minute walk before you walk in the door
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Talk through work on a walk before you open the door. It remembers who you are and shows you if work mode keeps following you home, so you can walk in feeling a little lighter.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Talk through work on a walk before you open the door. It remembers who you are and shows you if work mode keeps following you home, so you can walk in feeling a little lighter.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/provider-and-present-hero-v2.webp"
 ogImage: "/blog/provider-and-present-hero-v2.jpg"
@@ -87,7 +87,7 @@ If you want the fuller version of starting without writing, read [journaling for
 
 ## See the pattern without protecting a streak
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a short walk. There's no streak to break when life gets busy, and absence of entries never breaks it.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can talk it out on a short walk. There's no streak to break when life gets busy, and absence of entries never breaks it.
 
 You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, which gives you somewhere to unload the workday before you sit down at home. If the pattern is that you're still in work mode at dinner, seeing that is more useful than another unread entry.
 

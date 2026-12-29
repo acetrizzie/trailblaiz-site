@@ -25,7 +25,7 @@ takeaways:
 midCta:
   eyebrow: Keep walking
   headline: Walk and talk without stopping to write
-  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what's on your mind as you go. It remembers who you are and shows you the patterns in what you've said, so you can come home from your walk feeling a little lighter.
+  body: Trailblaiz is the smart voice journal for ambitious men carrying too much. Say what's on your mind as you go. It remembers who you are and shows you the patterns in what you've said, so you can come home from your walk feeling a little lighter.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/journaling-while-walking-hero-v1.webp"
 ogImage: "/blog/journaling-while-walking-hero-v1.jpg"
@@ -98,7 +98,7 @@ Sometimes the walk is about the quiet load you carry, the bills and open loops n
 
 ## How Trailblaiz fits a walk
 
-Trailblaiz is the smart journal for ambitious men carrying too much. You can speak what's on your mind as you go, without stopping to write.
+Trailblaiz is the smart voice journal for ambitious men carrying too much. You can speak what's on your mind as you go, without stopping to write.
 
 It lines up with the three places sit-down journaling tends to fail. There's no blank page, because talking is the way in. There's no streak to break when life gets busy, and absence of entries never breaks it. And you never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you can come back from the walk with a little more room in your head.
 

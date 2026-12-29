@@ -13,20 +13,20 @@ export const appStoreUrl = (
 
 export const siteConfig = {
   name: "Trailblaiz",
-  tagline: "the smart journal for ambitious men carrying too much",
-  title: "Trailblaiz | Smart journal for men carrying too much",
+  tagline: "the smart voice journal for ambitious men carrying too much",
+  title: "Trailblaiz | Smart voice journal for men carrying too much",
   appStoreUrl: appStoreUrl || DEFAULT_APP_STORE_URL,
   reviewUrl: "https://apps.apple.com/app/id6761481117?action=write-review",
   /** Live app policy: trailblaiz.me /privacy and /terms 301 here. */
   privacyUrl: "https://api.trailblaiz.me/privacy",
   termsUrl: "https://api.trailblaiz.me/terms",
   description:
-    "The smart journal for ambitious men carrying too much. Say what's on your mind, see your patterns, and walk away lighter. Community coming. 7-day free trial.",
+    "The smart voice journal for ambitious men carrying too much. Say what's on your mind, see your patterns, walk away lighter. Community coming. 7-day free trial.",
   appDescription:
-    "The smart journal for ambitious men carrying too much. Say what's on your mind, see your patterns, and walk away lighter. Community coming. 7-day free trial.",
+    "The smart voice journal for ambitious men carrying too much. Say what's on your mind, see your patterns, walk away lighter. Community coming. 7-day free trial.",
   url: siteUrl,
   ogImage: process.env.NEXT_PUBLIC_OG_IMAGE ?? "/og-trailblaiz.png",
-  ogImageAlt: "Trailblaiz, the smart journal for ambitious men carrying too much",
+  ogImageAlt: "Trailblaiz, the smart voice journal for ambitious men carrying too much",
   locale: "en_US",
   author: {
     name: "Acie Tran",
@@ -49,6 +49,7 @@ export const siteConfig = {
     "voice journal",
     "voice journal app",
     "smart journal",
+    "smart voice journal",
     "AI journal",
     "AI voice journal",
     "journal for dads",
