@@ -26,7 +26,7 @@ takeaways:
 midCta:
   eyebrow: Your joy counts too
   headline: Say how the day felt, and notice what lifted you
-  body: Trailblaiz is a smart journal built for talking it out. Say what's on your mind, and it remembers who you are, surfaces the moments that light you up, and gives you one concrete next move.
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say how the day felt, including the parts that were yours alone. It remembers who you are and shows you the moments that light you up, so your own joy is easier to see.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/when-your-joy-depends-on-the-joy-of-others-hero-v1.webp"
 ogImage: "/blog/when-your-joy-depends-on-the-joy-of-others-hero-v1.jpg"
@@ -101,9 +101,9 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 ## Finding joy that belongs to you
 
-Trailblaiz is a smart journal for ambitious dads. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
-You never have to flip back through old pages. Trailblaiz remembers who you are, surfaces the patterns you keep circling, and hands you one concrete next move. If the pattern is that your mood keeps rising and falling with everyone else's, seeing that is more useful than another unread note. And if the good moments keep showing up in the same places, it can help you see those too.
+You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you have a place to hear your own thoughts. If the pattern is that your mood keeps rising and falling with everyone else's, seeing that is more useful than another unread note. And if the good moments keep showing up in the same places, it can help you see those too.
 
 Then the move can be small. Put on the song. Take the coffee outside. Let one good thing be yours today.
 

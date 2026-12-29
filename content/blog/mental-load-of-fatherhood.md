@@ -19,12 +19,12 @@ takeaways:
     body: Turning the same list over in your head doesn't sort it. Saying it out loud gives it somewhere to land.
   - title: A notebook often stops early
     body: The blank page, a missed few days, and entries you never reread are where traditional journaling tends to fizzle.
-  - title: One next move lightens it
-    body: You don't have to solve the whole pile. See what keeps coming up, then pick one concrete next move.
+  - title: Saying it out loud lightens it
+    body: You don't have to solve the whole pile. See what keeps coming up, then decide if there's one small thing you want to do.
 midCta:
   eyebrow: Put the list down
   headline: Set down the mental load without flipping back through old notebooks
-  body: Say what's been circling, out loud, on a short walk. Trailblaiz remembers who you are, surfaces the patterns you keep coming back to, and gives you one concrete next move, so you never have to reread old pages to see them.
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what's been circling, out loud, on a short walk. It remembers who you are and shows you the patterns you keep coming back to, so you don't have to reread old pages to see them.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/mental-load-of-fatherhood-hero-v2.webp"
 ogImage: "/blog/mental-load-of-fatherhood-hero-v2.jpg"
@@ -83,7 +83,7 @@ That's why "just journal" can feel useless even when the intention is good.
 
 {{photo:/blog/mental-load-of-fatherhood-inline-v1.webp|A single ceramic mug on a quiet kitchen counter at night, lit by a warm under-cabinet light.}}
 
-## Talking it out, seeing the pattern, picking one next move
+## Talking it out, seeing the pattern, and letting some of it go
 
 You don't need a perfect habit to lighten what you're carrying. You need a way to get it out, notice what repeats, and leave with something you can do.
 
@@ -93,9 +93,9 @@ Then the useful part is what happens after you've said it:
 
 - What keeps coming up, even when you try to move on.
 - What's actually yours to handle, and what you can set down for now.
-- One concrete next move, small enough to do.
+- One small thing you might do.
 
-That's different from collecting more notes. A pile of entries can become one more thing to manage. One clear next move is something you can carry into tomorrow without adding a new system.
+That's different from collecting more notes. A pile of entries can become one more thing to manage. Seeing the pattern, or picking one small thing to do, doesn't require adding a new system.
 
 If writing is the part that stops you, [journaling for dads](/blog/journaling-for-dads/) covers how talking on a walk counts, with no blank page and no streak to protect.
 
@@ -103,11 +103,11 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 ## How Trailblaiz helps with the load you don't say out loud
 
-Trailblaiz is a smart journal for ambitious dads carrying too much. You can talk it out on a short walk, or type if you'd rather stay on the couch.
+Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a short walk, or type if you'd rather stay on the couch.
 
-It's built around the three places traditional journaling tends to fail. There's no blank page, because you can just say what's on your mind. There's no streak to break when life gets busy, and absence of entries never breaks it. And you never have to flip back through old pages. Trailblaiz remembers who you are, surfaces the patterns you keep circling, and hands you one concrete next move.
+It's built around the three places traditional journaling tends to fail. There's no blank page, because you can just say what's on your mind. There's no streak to break when life gets busy, and absence of entries never breaks it. And you never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you have less to keep track of by yourself.
 
-It captures what you say and gives you a structured insight plus that next move. It's a place to think out loud and get clearer, not another list to maintain.
+It captures what you say and gives you a structured insight plus your next move. It's a place to think out loud and get clearer, not another list to maintain.
 
 It's on the iPhone App Store, with a 7-day free trial. Pro is $119.99 a year. Google Play coming in 2027. The practical details are in the [FAQ](/faq/).
 
@@ -123,6 +123,6 @@ If that's the part you recognize, read [Provider and Present](/blog/provider-and
 
 The mental load of fatherhood is real, and it's often quiet. You can take it seriously without turning it into a story about failing.
 
-Say what's on your mind. Notice what keeps coming up. Pick one next move if you have one. That's enough for tonight.
+Say what's on your mind. Notice what keeps coming up. Let the rest wait until tomorrow. That's enough for tonight.
 
 If you want a place to start, use the [journal prompts for dads](/blog/journal-prompts-for-dads/), or start from the [Trailblaiz homepage](/).

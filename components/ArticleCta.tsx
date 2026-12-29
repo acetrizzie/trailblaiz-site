@@ -72,15 +72,15 @@ export function ArticleCta({ articleSlug }: { articleSlug: string }) {
         aria-labelledby="article-cta-heading"
         className="rounded-tb-card border border-border bg-surface px-4 py-6 shadow-tb-card sm:px-6"
       >
-        <p className="type-caption text-accent-soft/90">The smart journal for ambitious dads</p>
+        <p className="type-caption text-accent-soft/90">Try Trailblaiz on iPhone</p>
         <h2
           id="article-cta-heading"
           className="mt-2 text-balance text-2xl font-semibold tracking-tight text-primary"
         >
-          Try Trailblaiz on iPhone
+          The smart journal for ambitious men carrying too much.
         </h2>
         <p className="mt-3 max-w-2xl text-pretty text-base leading-relaxed text-secondary">
-          Trailblaiz is a smart journal built for walking and talking. Say what&apos;s on your mind, and it remembers who you are, surfaces the patterns you keep circling, and gives you one concrete next move.
+          Say what&apos;s on your mind. Trailblaiz remembers who you are and shows you the patterns you keep circling, so you don&apos;t have to carry it all in your head.
         </p>
         <div
           className="mt-5"
