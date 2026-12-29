@@ -48,6 +48,8 @@ You talk instead of writing. Keep walking, say what's on your mind in whatever o
 
 You don't need a special route or a long session. Around the block counts. So does the walk after drop-off, or ten quiet minutes once the house is settled. If you'd rather stay on the couch, that works too. Walking helps the thoughts move. It isn't a requirement.
 
+You're in good company on that loop. Charles Darwin took a daily walk on the Sandwalk, a path running around a small wood at Down House, his home in Kent. It's often remembered as his thinking path, and the picture is easy to recognize: a familiar route, walked again and again, where the mind gets room to work. You don't need a famous garden for that. The block around your house can do the same job, as long as you let yourself say what's on your mind while you go.
+
 If writing is the part that usually stops you, [journaling for dads](/blog/journaling-for-dads/) covers why talking counts.
 
 ## A simple way to do it on your next walk

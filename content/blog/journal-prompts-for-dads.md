@@ -46,6 +46,8 @@ You don't need a system for this. Just pick a question and say the answer.
 
 You can type the answer later if you want a record. You don't have to. What helps is saying it clearly enough that you can hear yourself. If you want to see why a walk works so well for this, [journaling while walking](/blog/journaling-while-walking/) covers how to talk it through without stopping to write, and the walking section on the [Trailblaiz homepage](/#walk) is built around the same idea.
 
+Good questions have a long history. In his autobiography, Benjamin Franklin described a daily plan he kept in a little book. It opened with a morning question, "What Good shall I do this Day?" and closed with an evening one, "What Good have I done to day?" He wrote that he followed the plan with occasional breaks, and that he was surprised to find himself fuller of faults than he had imagined. You don't need his strictness, and you don't need to grade yourself. What lasts is the simple idea: one honest question at the start or end of a day can show you something you wouldn't have noticed otherwise. Pick one prompt below and let it do that job.
+
 :::callout If you only have five minutes
 Use one prompt from the group that matches your day. Say the honest answer. Stop there.
 :::

@@ -61,6 +61,8 @@ You're allowed to be proud of the work. You're allowed to want more for your fam
 
 A cleaner line sounds ordinary. Finish what you can. Name what's still open. Then let home be home.
 
+Even people at the very top of their game talk about that line. In December 2026, Edmonton Oilers captain Connor McDavid spoke about becoming a father for the first time. "The game means everything to me, but at the end of the day there are things that are more important," he told reporters, adding that it "puts things into perspective, what the game means and how much family means to me." Most dads won't get a press conference for it, but the feeling is familiar. The work still matters. It just isn't the only thing that matters, and it's easy to forget that somewhere between the last email and the front door. Drawing the line is how you remember.
+
 ## A 10-minute walk can help you set work mode down
 
 You don't need a long reset. A 10-minute walk, or a few minutes in the car before you go in, is enough to say what's still with you. If you want the how-to, [journaling while walking](/blog/journaling-while-walking/) covers talking it out without stopping to write, and the walking section on the [Trailblaiz homepage](/#walk) is built around the same idea.
