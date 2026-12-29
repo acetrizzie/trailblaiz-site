@@ -21,12 +21,12 @@ takeaways:
     body: Sitting quietly helps you breathe. Saying the day out loud gives the leftover work somewhere to land.
   - title: Three minutes is enough
     body: A short voice brain-dump can mark the line between work mode and walking in.
-  - title: Leave with one next move
+  - title: Walk in a little lighter
     body: You don't have to solve the day. Name one thing you can set down, then go inside.
 midCta:
   eyebrow: Before showtime
   headline: Say the day out loud before you walk through the front door
-  body: Trailblaiz is a smart journal built for talking it out. Use the few minutes in the car to say what's still with you, and it remembers who you are, surfaces what keeps coming up, and gives you one concrete next move.
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Use the few minutes in the car to say what's still with you. It remembers who you are and shows you what keeps coming up, so you can walk through the front door feeling a little lighter.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/how-to-switch-off-after-work-hero-v1.webp"
 ogImage: "/blog/how-to-switch-off-after-work-hero-v1.jpg"
@@ -64,7 +64,7 @@ What helps is making the pause specific.
 1. Stay in the car for about three minutes. You don't need a timer if you don't want one. Long enough to say the day. Short enough that you'll actually do it.
 2. Say what's still with you, out loud. The meeting. The unfinished task. How tired you are. Start in the middle. Messy is fine.
 3. Say what you want the first few minutes inside to feel like. Not a perfect evening. Just the version of you who walked in.
-4. Name one next move, if one is obvious. Leave the laptop in the bag. Set the phone down. Deal with tomorrow's problem tomorrow.
+4. If you think of something small that would help, name it. Leave the laptop in the bag. Set the phone down. Deal with tomorrow's problem tomorrow.
 5. Then go in. Don't turn the three minutes into homework, a streak, or a promise to do this every night.
 
 :::callout A 3-minute voice brain-dump
@@ -99,9 +99,9 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 "Turn off" is a strong phrase for a tired evening. You don't have to shut everything down. You need enough room to arrive.
 
-Trailblaiz is a smart journal for ambitious dads. You can talk it out in the parked car, on a short walk, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out in the parked car, on a short walk, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
-You never have to flip back through old pages. Trailblaiz remembers who you are, surfaces the patterns you keep circling, and hands you one concrete next move. If the pattern is that work is still with you in the driveway, seeing that is more useful than another unread note.
+You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you can get the leftover thoughts out of your head before you walk in. If the pattern is that work is still with you in the driveway, seeing that is more useful than another unread note.
 
 Then the move can be small. Leave the bag by the door. Walk in for the hello. Let the unfinished thing wait.
 
@@ -109,6 +109,6 @@ It's on the iPhone App Store, with a 7-day free trial. Pro is $119.99 a year. Go
 
 ## Walk in after you've said the day
 
-How to switch off after work can start in the few minutes you already spend in the car. Say what's still with you. Notice if it's the same loop as last time. Pick one next move, then open the door.
+How to switch off after work can start in the few minutes you already spend in the car. Say what's still with you. Notice if it's the same loop as last time. Set down what's left of the day, then open the door.
 
 If the harder part is being on the floor with your kids while your head is still at work, read [how to be present with your kids](/blog/how-to-be-present-with-your-kids/). Or start from the [Trailblaiz homepage](/).

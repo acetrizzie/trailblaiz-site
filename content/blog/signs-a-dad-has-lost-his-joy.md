@@ -24,11 +24,11 @@ takeaways:
   - title: Noticing is the first step back
     body: You don't have to fix all five at once. Seeing which one fits is enough to start.
   - title: Say it out loud
-    body: A few honest minutes of talking can show you what lights you up and give you one small next move.
+    body: A few honest minutes of talking can show you what lights you up and help you feel a little lighter.
 midCta:
   eyebrow: Finding your way back
   headline: Say what's been flat, and notice what still lights you up
-  body: Trailblaiz is a smart journal built for talking it out. Say how the week actually felt, and it remembers who you are, surfaces the patterns you might miss, and gives you one concrete next move.
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say how the week actually felt. It remembers who you are and shows you the patterns you might miss, including the moments that still light you up.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/signs-a-dad-has-lost-his-joy-hero-v1.webp"
 ogImage: "/blog/signs-a-dad-has-lost-his-joy-hero-v1.jpg"
@@ -115,9 +115,9 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 You don't have to fix all five signs at once. Start by noticing which one felt most like you.
 
-Trailblaiz is a smart journal for ambitious dads. You can talk it out on a short walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a short walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
-You never have to flip back through old pages. Trailblaiz remembers who you are, surfaces the patterns you keep circling, and hands you one concrete next move. If the pattern is that your best moments keep happening on a walk, or when you finally pick up the guitar, seeing that is more useful than another unread note.
+You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you can say how your week really felt and notice what you might have missed. If the pattern is that your best moments keep happening on a walk, or when you finally pick up the guitar, seeing that is more useful than another unread note.
 
 Then the move can be small. Twenty minutes with something you used to love. A laugh you let yourself stay in. An hour of rest that you don't earn first.
 

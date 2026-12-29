@@ -15,8 +15,8 @@ relatedSlugs:
   - journaling-while-walking
 midCta:
   eyebrow: Say it, don't write it
-  headline: Speak these prompts out loud and get one concrete next move
-  body: Trailblaiz is a smart journal built for walking and talking. Answer a prompt out loud on your walk, and it remembers who you are, surfaces the patterns across what you've said, and gives you one concrete next move.
+  headline: Speak these prompts out loud and walk away lighter
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Answer one of these prompts out loud while you walk. It remembers who you are and shows you the patterns across what you've said, so you don't have to write anything to hear yourself clearly.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/journal-prompts-for-dads-hero-v2.webp"
 ogImage: "/blog/journal-prompts-for-dads-hero-v2.jpg"
@@ -42,7 +42,7 @@ You don't need a system for this. Just pick a question and say the answer.
 1. Choose one group that fits today.
 2. Read one prompt, or remember it, and answer it out loud as you walk.
 3. If a second question helps, use it. If the first one opened enough, stop.
-4. Before you get home, ask: what is one next move, if any?
+4. Before you get home, ask: is there one small thing I might do, if anything?
 
 You can type the answer later if you want a record. You don't have to. What helps is saying it clearly enough that you can hear yourself. If you want to see why a walk works so well for this, [journaling while walking](/blog/journaling-while-walking/) covers how to talk it through without stopping to write, and the walking section on the [Trailblaiz homepage](/#walk) is built around the same idea.
 
@@ -114,10 +114,10 @@ You don't need a theme for the month. You need a question that's true tonight. I
 
 ## After you answer
 
-If one next move shows up, keep it small. Send the message. Put the laptop away. Sit down for the story. Write the one thing you'll handle tomorrow.
+If you think of something you want to do, keep it small. Send the message. Put the laptop away. Sit down for the story. Write the one thing you'll handle tomorrow.
 
 If nothing shows up, that's fine. You still got the thought out of your head and into words.
 
-Trailblaiz is a smart journal for ambitious dads. You can speak or type what's on your mind, see your patterns, and get one concrete next move. It's on the iPhone App Store with a 7-day free trial. For how it works, see the [FAQ](/faq/) or the [Trailblaiz homepage](/). The founder story is on [Acie Tran's author page](/author/acie-tran/).
+Trailblaiz is the smart journal for ambitious men carrying too much. You can speak or type what's on your mind. It remembers who you are and shows you your patterns, so you can hear yourself more clearly. It's on the iPhone App Store with a 7-day free trial. For how it works, see the [FAQ](/faq/) or the [Trailblaiz homepage](/). The founder story is on [Acie Tran's author page](/author/acie-tran/).
 
 If you want the longer version of why talking counts, go back to [journaling for dads](/blog/journaling-for-dads/).

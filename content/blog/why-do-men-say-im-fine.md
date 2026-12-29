@@ -21,11 +21,11 @@ takeaways:
   - title: Unspoken weight doesn't disappear
     body: What stays unnamed tends to come out sideways, as distance, short patience, or a tired kind of quiet.
   - title: Say it somewhere first
-    body: You don't have to have the perfect words. Say it out loud, see what keeps coming up, and take one small next move.
+    body: You don't have to have the perfect words. Say it out loud, see what keeps coming up, and walk away a little lighter.
 midCta:
   eyebrow: Before you say "I'm fine"
   headline: Say what you're carrying somewhere it can be heard
-  body: Trailblaiz is a smart journal built for talking it out. Say what's really going on, and it remembers who you are, surfaces what keeps coming up, and gives you one concrete next move.
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what's really going on, even if the words come out messy. It remembers who you are and shows you what keeps coming up, so you can get the rest out of your head.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/why-do-men-say-im-fine-hero-v1.webp"
 ogImage: "/blog/why-do-men-say-im-fine-hero-v1.jpg"
@@ -104,7 +104,7 @@ If the pile itself feels familiar, [the mental load of fatherhood](/blog/mental-
 
 {{takeaways}}
 
-## One grounded next move
+## A small, honest way to start
 
 You don't need the perfect words tonight. Try this instead.
 
@@ -122,9 +122,9 @@ If the weight feels heavy or has lasted a long time, talking to a doctor or a pr
 
 ## A place to say it before you say it to anyone else
 
-Trailblaiz is a smart journal for ambitious dads. You can talk it out on a walk, in the car before you head inside, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a walk, in the car before you head inside, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
-You never have to flip back through old pages. Trailblaiz remembers who you are, surfaces the patterns you keep circling, and hands you one concrete next move. If the pattern is that you say "I'm fine" most on the weeks you're carrying the most, seeing that is more useful than another unread note.
+You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you can put it into words and walk away a little lighter. If the pattern is that you say "I'm fine" most on the weeks you're carrying the most, seeing that is more useful than another unread note.
 
 Then the move can be small. Say one honest sentence at dinner, or talk it through on a walk, the way [journaling while walking](/blog/journaling-while-walking/) describes.
 

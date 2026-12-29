@@ -24,7 +24,7 @@ takeaways:
 midCta:
   eyebrow: Before you walk in
   headline: Unload work mode on a 10-minute walk before you walk in the door
-  body: Say what's following you home while you're still outside. Trailblaiz is a smart journal built for walking and talking. It remembers who you are, surfaces the pattern if work mode keeps following you home, and gives you one concrete next move.
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Talk through work on a walk before you open the door. It remembers who you are and shows you if work mode keeps following you home, so you can walk in feeling a little lighter.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/provider-and-present-hero-v2.webp"
 ogImage: "/blog/provider-and-present-hero-v2.jpg"
@@ -67,7 +67,7 @@ Even people at the very top of their game talk about that line. In December 2026
 
 You don't need a long reset. A 10-minute walk, or a few minutes in the car before you go in, is enough to say what's still with you. If you want the how-to, [journaling while walking](/blog/journaling-while-walking/) covers talking it out without stopping to write, and the walking section on the [Trailblaiz homepage](/#walk) is built around the same idea.
 
-Say the thing that's following you home. Say who you want to be in the first few minutes after you walk in. If one next move for tomorrow shows up, name it. Then you're allowed to arrive.
+Say the thing that's following you home. Say who you want to be in the first few minutes after you walk in. If you think of something small you'll want to do tomorrow, name it. Then you're allowed to arrive.
 
 If you want prompts for that transition, the after-work group in [journal prompts for dads](/blog/journal-prompts-for-dads/) is written to be spoken out loud.
 
@@ -87,9 +87,9 @@ If you want the fuller version of starting without writing, read [journaling for
 
 ## See the pattern without protecting a streak
 
-Trailblaiz is a smart journal for ambitious dads. You can talk it out on a short walk. There's no streak to break when life gets busy, and absence of entries never breaks it.
+Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a short walk. There's no streak to break when life gets busy, and absence of entries never breaks it.
 
-You never have to flip back through old pages. Trailblaiz remembers who you are, surfaces the patterns you keep circling, and hands you one concrete next move. If the pattern is that you're still in work mode at dinner, seeing that is more useful than another unread entry.
+You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, which gives you somewhere to unload the workday before you sit down at home. If the pattern is that you're still in work mode at dinner, seeing that is more useful than another unread entry.
 
 Then the move can be small. Put the laptop away. Sit down for the story. Leave tomorrow's problem for tomorrow.
 
@@ -103,6 +103,6 @@ It's on the iPhone App Store, with a 7-day free trial. Pro is $119.99 a year. Go
 
 Being a good provider and a present father can live in the same week. The work is noticing when the habits that make you sharp at work are still on, and choosing one small move back to presence.
 
-Say what's following you home. See if it's the same pattern as last time. Pick one next move, then walk in.
+Say what's following you home. See if it's the same pattern as last time. Leave work outside, then walk in.
 
 For the bigger picture of what dads carry quietly, go back to [the mental load of fatherhood](/blog/mental-load-of-fatherhood/). Or start from the [Trailblaiz homepage](/).

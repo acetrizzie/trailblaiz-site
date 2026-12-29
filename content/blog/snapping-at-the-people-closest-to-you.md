@@ -25,8 +25,8 @@ takeaways:
     body: Coming back and saying sorry shows your kids that hard moments can be mended.
 midCta:
   eyebrow: After the sharp moment
-  headline: Say what was really going on, and find one next move
-  body: Trailblaiz is a smart journal built for talking it out. Say what happened and how it felt, and it remembers who you are, surfaces what keeps coming up, and gives you one concrete next move.
+  headline: Say what was really going on, and see what keeps coming up
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what happened and how it felt. Get it all out, unedited. It remembers who you are and shows you the patterns that keep coming up.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/snapping-at-the-people-closest-to-you-hero-v1.webp"
 ogImage: "/blog/snapping-at-the-people-closest-to-you-hero-v1.jpg"
@@ -99,9 +99,9 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 ## Seeing what's underneath the snap
 
-Trailblaiz is a smart journal for ambitious dads. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out on a walk, in the car, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
-You never have to flip back through old pages. Trailblaiz remembers who you are, surfaces the patterns you keep circling, and hands you one concrete next move. If the pattern is that the sharp moments come at the end of the longest days, seeing that is more useful than another unread note.
+You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you can get it all out and notice what's behind those moments. If the pattern is that the sharp moments come at the end of the longest days, seeing that is more useful than another unread note.
 
 Then the move can be small. Eat something before the evening rush. Take the long way in from the car. Go back and repair.
 

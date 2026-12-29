@@ -21,12 +21,12 @@ takeaways:
     body: Putting it away helps a little. The thoughts often come with you anyway.
   - title: Say the day before you try to drop it
     body: A few honest minutes out loud can clear more of the loop than telling yourself to just be present.
-  - title: Leave with one next move
+  - title: Leave a little lighter
     body: You do not need a perfect evening. One small move back into the room is enough.
 midCta:
   eyebrow: Before you sit down on the floor
   headline: Say what's still at work, then be with your kids
-  body: Trailblaiz is a smart journal built for talking it out. Say what's still replaying, and it remembers who you are, surfaces what keeps coming up, and gives you one concrete next move.
+  body: Trailblaiz is the smart journal for ambitious men carrying too much. Say what's still replaying from work before you sit down with your kids. It remembers who you are and shows you what keeps coming up, so you can come into the room feeling a little lighter.
   buttonLabel: Try Trailblaiz on iPhone
 coverImage: "/blog/how-to-be-present-with-your-kids-hero-v1.webp"
 ogImage: "/blog/how-to-be-present-with-your-kids-hero-v1.jpg"
@@ -74,7 +74,7 @@ Here's a simple version:
 1. Name where you actually are. "I'm on the floor. My head is still at work."
 2. Say what's replaying, in any order. The meeting. The unfinished task. The tone you used. Messy is fine.
 3. Say who you want to be for the next little while. Not a better person in general. Just the dad in this room.
-4. Pick one next move, if one shows up. Put the bag down. Sit for the story. Leave tomorrow's problem for tomorrow.
+4. If something obvious comes to mind, try one small thing. Put the bag down. Sit for the story. Leave tomorrow's problem for tomorrow.
 5. Stop there. Don't turn it into a score, a streak, or a promise to do this perfectly every night.
 
 :::callout A short spoken reset
@@ -111,9 +111,9 @@ If writing is the part that stops you, [journaling for dads](/blog/journaling-fo
 
 If this happens most nights, the useful thing isn't a longer entry. It's seeing the pattern.
 
-Trailblaiz is a smart journal for ambitious dads. You can talk it out in the car, on a short walk, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
+Trailblaiz is the smart journal for ambitious men carrying too much. You can talk it out in the car, on a short walk, or once the house is quiet. There's no blank page to fill, and there's no streak to break when life gets busy. Absence of entries never breaks it.
 
-You never have to flip back through old pages. Trailblaiz remembers who you are, surfaces the patterns you keep circling, and hands you one concrete next move. If the pattern is that you're on the floor with your kids while your head is still at work, seeing that is more useful than another unread note.
+You never have to flip back through old pages. Trailblaiz remembers who you are and surfaces the patterns you keep circling, so you have somewhere to set the day down before you join your kids. If the pattern is that you're on the floor with your kids while your head is still at work, seeing that is more useful than another unread note.
 
 Then the move can be small. Leave the phone in your bag. Sit down for the blocks. Let the unfinished thing wait until morning.
 
@@ -123,6 +123,6 @@ It's on the iPhone App Store, with a 7-day free trial. Pro is $119.99 a year. Go
 
 How to be present for your kids after work doesn't have to mean a perfect evening. It can mean noticing that your head is still elsewhere, saying what's still with you, and choosing one small way back into the room.
 
-Say the day. See if it's the same loop as last time. Pick one next move, then sit down with them.
+Say the day. See if it's the same loop as last time. Let the day go, then sit down with them.
 
 If the workday itself is what follows you through the door, read [how to switch off after work](/blog/how-to-switch-off-after-work/). Or start from the [Trailblaiz homepage](/).

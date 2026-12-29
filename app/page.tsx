@@ -44,7 +44,7 @@ const FEATURES = [
 const BELIEFS = [
   {
     lead: "Clear your head.",
-    rest: "Dump what's on your mind, see your patterns, and get your next move every time.",
+    rest: "Say what's on your mind, see your patterns, and walk away a little lighter.",
   },
   {
     lead: "Stop carrying it alone.",
@@ -89,7 +89,7 @@ export default function HomePage() {
                   Keep your ambitions. Don&apos;t lose your joy.
                 </h1>
                 <p className="mt-5 w-full text-pretty text-lg font-medium leading-relaxed text-primary/90 sm:text-xl">
-                  Trailblaiz is a smart journal for ambitious dads carrying too
+                  Trailblaiz is the smart journal for ambitious men carrying too
                   much. Dump what&apos;s on your mind, see your patterns, and
                   walk away clearer.
                 </p>
@@ -500,10 +500,10 @@ export default function HomePage() {
       <section id="early-access" className="py-14 sm:py-20">
         <div className="mx-auto w-full max-w-content px-4">
           <h2 className="text-balance text-2xl font-semibold tracking-tight text-primary sm:text-3xl lg:text-[clamp(1.875rem,2.4vw,2.25rem)]">
-            The smart journal for ambitious dads.
+            The smart journal for ambitious men carrying too much.
           </h2>
           <p className="mt-3 max-w-2xl text-pretty text-secondary">
-            Get the job done. Walk away clearer. Just dump it.
+            Say what&apos;s on your mind out loud, and walk away a little lighter.
           </p>
           <div className="mt-6">
             <AppStoreDownload variant="badge" />
