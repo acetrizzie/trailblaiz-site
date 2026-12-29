@@ -53,6 +53,8 @@ Some dads describe it as feeling like anything marked "for me" must be selfish. 
 
 It often isn't. An hour for yourself doesn't take love away from your kids. It can be part of how you come back to them with more of yourself.
 
+History has a well-known example of a busy man giving himself something that was just for him. Winston Churchill didn't start painting until he was 40. In 1915, after he was pushed out as First Lord of the Admiralty following the Gallipoli campaign, he wrote, "I had great anxiety and no means of relieving it." He turned to painting, and it became a lifelong pastime. You don't need a statesman's schedule or a studio. The point is smaller and kinder than that: doing something for yourself isn't a betrayal of your responsibilities. For a lot of people, it's part of how they carry them. An hour that's yours can be exactly that.
+
 ## What happens when the guilt wins
 
 When the guilt wins often enough, the things that used to refill you quietly drop out of your week.

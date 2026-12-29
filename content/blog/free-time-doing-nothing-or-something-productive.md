@@ -59,6 +59,8 @@ Real rest gives something back. It might be quiet, like reading or sitting outsi
 
 Active rest counts. Rest doesn't have to mean lying still. It means doing something that restores you instead of draining you.
 
+Movies have played with this too. In Pixar's The Incredibles, Bob Parr, once the superhero Mr. Incredible, spends his days as a claims adjuster and misses his old life. What used to make him feel alive has been packed away, and the ordinary routine doesn't give much back. Plenty of dads know a smaller version of that: the guitar in the corner, the bike in the garage, the thing you used to love before every hour had a job. Free time is one of the few places that part of you can come back. It doesn't have to be heroic. Twenty minutes with something you actually enjoy can be enough to feel like yourself again.
+
 ## How to use free time in a way that brings joy back
 
 You don't need a new routine. You just need a small choice before the hour slips away.

@@ -49,6 +49,8 @@ It can also look like a running tally in your head. Did I do enough today? Could
 
 And it can look like losing touch with the parts of you that aren't about providing. The things you enjoyed, the person you were before every hour had a job attached to it.
 
+Two famous men have talked about this from opposite ends. In December 2026, wrestling legend Ric Flair was asked about his biggest regret from his career and said, "I regret not spending more time with my children, but my job didn't allow me to do so." Years earlier, in his 2017 farewell address, Barack Obama turned to his daughters and said, "Of all that I've done in my life, I am most proud to be your dad." One looked back at time the work took. The other, at the end of one of the biggest jobs in the world, named being a dad above all of it. Neither man is a model for your life. But both point to the same thing: what lasts is who you were with your kids, not only what you provided.
+
 ## Why providing can start to feel like the whole job
 
 Many dads grew up learning that being a good man meant taking care of people. That's a good thing to learn. The trouble comes when it becomes the only way you know to feel good about yourself.

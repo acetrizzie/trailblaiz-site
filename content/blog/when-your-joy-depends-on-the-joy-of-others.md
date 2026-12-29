@@ -57,6 +57,8 @@ It can also come from love. You want your kids to feel safe and happy. You want 
 
 The trouble is that kids don't need you to feel everything they feel. They need you to be steady while they feel it. And you can't be steady if every hard moment for them knocks you over too.
 
+On Christmas Day 2026, LeBron and Bronny James became the first father and son to face each other in an NBA game, guarding each other for a handful of possessions late in the Philadelphia 76ers' win over the Los Angeles Lakers. Afterward, LeBron said the basketball was "cool, but that's extra credit," and that being able to wake up and be together over the holiday was "really cool." It's a nice picture of a dad whose joy can sit beside his son's instead of hanging on the scoreboard. Bronny won that moment on the floor, and his dad still put waking up together ahead of the basketball. Your family's moods matter. They just don't have to decide whether you're allowed a good day.
+
 ## Caring about them without losing yourself
 
 The goal isn't to care less. It's to let your joy sit beside theirs, instead of only inside theirs.

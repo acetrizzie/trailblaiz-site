@@ -75,6 +75,8 @@ You won't catch every moment before it happens. But a few small habits can give 
 
 Repair matters. Kids don't need a dad who never loses his patience. They need a dad who comes back, owns it, and shows them that hard moments can be mended.
 
+Some dads carry an older worry into these moments: that they're turning into their own father. Bruce Springsteen has talked openly about that. Asked by Gayle King on CBS This Morning whether his complicated relationship with his dad influenced the father he became, he said, "Yeah, there were a lot of mistakes I didn't want to make." He added that he didn't want his kids "to have to dig themselves out of my hole," and that parents do their best not to pass too much of their own struggles on to their children. A sharp moment doesn't decide what you pass on. What you do next can: the breath, the apology, the choice to try again.
+
 {{photo:/blog/snapping-at-the-people-closest-to-you-inline-v1.webp|A dad seen from behind standing at a kitchen sink with both hands on the counter, head slightly bowed, a child's small rain boots on the floor behind him, in cool evening light.|A pause at the sink can be enough to come back to the moment differently.}}
 
 ## Refilling what patience runs on

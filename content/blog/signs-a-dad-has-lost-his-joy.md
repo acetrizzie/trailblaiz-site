@@ -49,6 +49,8 @@ Losing joy rarely shows up as one big moment. It looks more like going through t
 
 It can also look like the things you used to love losing their pull. The hobby, the music, the game, the long walk. Nothing is wrong, exactly. It just doesn't feel like much anymore.
 
+Pop culture has a surprisingly good picture of this. In the anime and manga One Punch Man, Saitama trains until he can beat almost any opponent with a single punch. Then the thrill drains out of it. Nothing challenges him anymore, and he moves through his days flat and bored, even though he got exactly what he set out to get. Plenty of dads know a quieter version: the career built, the family provided for, the goals checked off, and still a sense that something has gone dull. The hopeful part is that dull isn't the same as gone. Joy tends to come back through small things you actually enjoy, not bigger achievements.
+
 Below are five signs worth noticing. You might see yourself in one of them, or in all five. Either way, none of them is a verdict on the kind of dad you are.
 
 ## Sign 1: Guilt for doing anything for yourself
