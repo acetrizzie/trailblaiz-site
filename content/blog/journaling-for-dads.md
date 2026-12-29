@@ -74,6 +74,8 @@ This is especially practical if you already talk things out when you walk. [Acie
 
 You can still write if you like writing. Some dads think better with a pen. Use that. The point isn't to replace writing. It's to stop making writing the only way in.
 
+History backs that up in a surprising way. Marcus Aurelius, the Roman emperor, left behind the private notes we now call the Meditations. Britannica describes them as fragmentary reflections, probably written in the early 170s while he was leading military campaigns along the Danube, and says it's uncertain whether he meant anyone else to read them. In a way, it suggests, he wrote them to steady himself for daunting responsibilities. That's close to what a lot of dads are after: not a polished diary, but a place to be honest with yourself about what's heavy and how you want to carry it. You don't need perfect sentences for that. You need somewhere for the thought to land.
+
 {{photo:/blog/journaling-for-dads-inline-v1.webp|Sneakers stepping along a quiet tree-lined neighborhood sidewalk in soft morning light, with long shadows across the pavement.|A few honest minutes on a walk can be the whole entry.}}
 
 ## How to start when you don't like writing

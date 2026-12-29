@@ -53,6 +53,8 @@ What dads carry that no one sees often looks like this:
 
 None of that means you're failing. A lot of capable, ambitious dads carry this because they take their responsibilities seriously. The cost is that it stays in your head, where it can keep circling long after the task itself is done.
 
+There's an old picture for that feeling. In Greek myth, Atlas was one of the Titans who fought against Zeus, and as punishment he was condemned to hold up the heavens. Statues have shown him bearing that weight for more than two thousand years, which is probably why his name still comes up whenever someone seems to be carrying everything. A lot of dads know a quieter version of it: the bills, the calendar, the worry about whether you're doing enough, held up day after day with no one watching. The difference is that you aren't sentenced to it. Some of what you're holding can be said out loud, shared, or set down for the night.
+
 ## Why trying to think through it keeps it looping
 
 Thinking is useful. The trouble is when thinking becomes the only place the load lives.
