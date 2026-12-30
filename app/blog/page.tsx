@@ -1,10 +1,28 @@
 import type { Metadata } from "next";
+import { Anton, Inter } from "next/font/google";
 import Link from "next/link";
 
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { formatPostDate, getAllPosts } from "@/lib/blog";
+
+import "./blog-index.css";
+
+const anton = Anton({
+  weight: "400",
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-anton",
+});
+
+const inter = Inter({
+  weight: ["400", "500", "600", "700"],
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-inter",
+});
+
 
 export const metadata: Metadata = {
   title: {
@@ -36,6 +54,7 @@ export default function BlogIndexPage() {
   const [featured, ...rest] = posts;
 
   return (
+    <div className={`tb-blog-index ${anton.variable} ${inter.variable}`}>
     <main id="main-content" className="min-h-dvh">
       <SiteHeader />
       <section className="px-4 pb-16 pt-12 sm:pb-24 sm:pt-16">
@@ -44,8 +63,8 @@ export default function BlogIndexPage() {
             <p className="inline-flex items-center gap-2 rounded-tb-pill border border-border bg-surface-raised px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secondary">
               Blog
             </p>
-            <h1 className="mt-6 text-balance text-5xl font-extrabold leading-[0.95] tracking-[-0.04em] text-primary sm:text-6xl md:text-7xl lg:text-[5.25rem]">
-              Notes for ambitious dads
+            <h1 className="tb-blog-title mt-6 text-primary">
+              Notes for <span className="tb-blog-hl">ambitious dads</span>
             </h1>
             <p className="mt-6 max-w-2xl text-pretty text-lg font-medium leading-relaxed text-primary/90 sm:text-xl">
               Practical writing on journaling, presence, and getting a clearer head.
@@ -175,5 +194,6 @@ export default function BlogIndexPage() {
       </section>
       <SiteFooter />
     </main>
+    </div>
   );
 }
