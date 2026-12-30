@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Anton, Inter } from "next/font/google";
 import Link from "next/link";
 
-import { NewsletterSignup } from "@/components/NewsletterSignup";
+import { BlogAppDownloadCta, BlogGuideCta } from "@/components/ArticleCta";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { formatPostDate, getAllPosts } from "@/lib/blog";
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     absolute: "Blog for Ambitious Dads | Trailblaiz",
   },
   description:
-    "Practical notes for ambitious dads on journaling, presence, and clearing your head. Written by Acie Tran, founder of Trailblaiz.",
+    "Practical notes for ambitious dads on journaling, presence, and clearing your head.",
   alternates: {
     canonical: "/blog/",
   },
@@ -38,46 +38,53 @@ export const metadata: Metadata = {
     url: "/blog/",
     title: "Blog for Ambitious Dads | Trailblaiz",
     description:
-      "Practical notes for ambitious dads on journaling, presence, and clearing your head. Written by Acie Tran, founder of Trailblaiz.",
+      "Practical notes for ambitious dads on journaling, presence, and clearing your head.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Blog for Ambitious Dads | Trailblaiz",
     description:
-      "Practical notes for ambitious dads on journaling, presence, and clearing your head. Written by Acie Tran, founder of Trailblaiz.",
+      "Practical notes for ambitious dads on journaling, presence, and clearing your head.",
   },
 };
 
 
 export default function BlogIndexPage() {
-  const posts = getAllPosts();
+  const posts = [...getAllPosts()].sort((a, b) => {
+    const published = Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
+    if (published !== 0) return published;
+    const updated = Date.parse(b.updatedAt) - Date.parse(a.updatedAt);
+    if (updated !== 0) return updated;
+    if (a.title !== b.title) return a.title.localeCompare(b.title, "en-US");
+    return a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0;
+  });
   const [featured, ...rest] = posts;
 
   return (
     <div className={`tb-blog-index ${anton.variable} ${inter.variable}`}>
     <main id="main-content" className="min-h-dvh">
       <SiteHeader />
-      <section className="px-4 pb-16 pt-12 sm:pb-24 sm:pt-16">
+      <section className="px-4 pb-16 pt-5 sm:pb-24 sm:pt-12">
         <div className="mx-auto w-full max-w-content">
           <header className="max-w-4xl">
-            <p className="inline-flex items-center gap-2 rounded-tb-pill border border-border bg-surface-raised px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secondary">
+            <p className="hidden items-center gap-2 sm:inline-flex rounded-tb-pill border border-border bg-surface-raised px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secondary">
               Blog
             </p>
             <h1 className="tb-blog-title mt-6 text-primary">
               Notes for <span className="tb-blog-hl">ambitious dads</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-pretty text-lg font-medium leading-relaxed text-primary/90 sm:text-xl">
+            <p className="mt-3 max-w-2xl text-pretty text-base font-medium leading-snug text-primary/90 sm:mt-5 sm:text-xl sm:leading-relaxed">
               Practical writing on journaling, presence, and getting a clearer head.
             </p>
           </header>
 
           {featured ? (
-            <article className="group mt-12 overflow-hidden rounded-tb-2xl border border-border bg-surface shadow-tb-card transition-colors hover:border-border-strong md:mt-14 md:grid md:grid-cols-2">
+            <article className="group mt-5 overflow-hidden rounded-tb-2xl border border-border bg-surface shadow-tb-card transition-colors hover:border-border-strong md:mt-10 lg:grid lg:grid-cols-[1.25fr_1fr]">
               <Link
                 href={`/blog/${featured.slug}/`}
                 aria-hidden="true"
                 tabIndex={-1}
-                className="relative block aspect-[16/9] overflow-hidden bg-surface-raised md:aspect-auto md:min-h-[24rem]"
+                className="relative block h-36 overflow-hidden bg-surface-raised sm:h-72 lg:h-auto lg:min-h-[28rem]"
               >
                 {featured.coverImage ? (
                   <img
@@ -91,27 +98,27 @@ export default function BlogIndexPage() {
                   />
                 ) : null}
               </Link>
-              <div className="flex flex-col justify-center px-5 py-6 sm:px-8 sm:py-10">
+              <div className="flex flex-col justify-center px-4 py-4 sm:px-8 sm:py-10">
                 <div className="flex flex-wrap items-center gap-3">
                   <span className="inline-flex rounded-tb-pill border border-accent/40 bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-accent-soft">
                     Latest
                   </span>
                   <p className="type-caption text-accent-soft/90">{featured.pillar}</p>
                 </div>
-                <h2 className="mt-4 text-balance text-2xl font-bold leading-tight tracking-tight text-primary sm:text-3xl lg:text-4xl">
+                <h2 className="mt-3 text-balance text-2xl font-bold sm:mt-4 leading-tight tracking-tight text-primary sm:text-3xl lg:text-4xl">
                   <Link href={`/blog/${featured.slug}/`} className="hover:text-accent">
                     {featured.title}
                   </Link>
                 </h2>
-                <p className="mt-3 text-sm text-muted">
+                <p className="mt-2 text-sm text-muted sm:mt-3">
                   <time dateTime={featured.publishedAt}>{formatPostDate(featured.publishedAt)}</time>
                   <span aria-hidden="true"> · </span>
                   {featured.readingTime}
                 </p>
-                <p className="mt-4 text-pretty text-base leading-relaxed text-secondary sm:text-lg">
+                <p className="mt-3 text-pretty text-base leading-relaxed text-secondary sm:mt-4 sm:text-lg">
                   {featured.description}
                 </p>
-                <p className="mt-6">
+                <p className="mt-4 sm:mt-6">
                   <Link
                     href={`/blog/${featured.slug}/`}
                     className="tb-btn inline-flex min-h-11 items-center rounded-tb-button border border-border-strong bg-white/10 px-5 text-sm font-semibold text-primary hover:bg-white/15"
@@ -123,8 +130,13 @@ export default function BlogIndexPage() {
             </article>
           ) : null}
 
+          <div className="mt-5 space-y-3 md:mt-8">
+            <BlogGuideCta />
+            <BlogAppDownloadCta />
+          </div>
+
           {rest.length > 0 ? (
-            <ul className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+            <ul className="mt-8 grid grid-cols-1 gap-6 md:mt-10 md:grid-cols-2">
               {rest.map((post) => (
                 <li key={post.slug}>
                   <article className="group flex h-full flex-col overflow-hidden rounded-tb-2xl border border-border bg-surface shadow-tb-card transition-colors hover:border-border-strong">
@@ -175,21 +187,6 @@ export default function BlogIndexPage() {
               ))}
             </ul>
           ) : null}
-
-          <section
-            aria-labelledby="blog-newsletter-heading"
-            className="mt-14 rounded-tb-2xl border border-border bg-surface-raised px-5 py-7 sm:px-8 sm:py-8"
-          >
-            <h2 id="blog-newsletter-heading" className="text-balance text-xl font-semibold tracking-tight text-primary sm:text-2xl">
-              A newsletter for dads finding clarity and joy again
-            </h2>
-            <p className="mt-2 text-sm leading-relaxed text-secondary sm:text-base">
-              Practical ideas, and first word when the dad community opens.
-            </p>
-            <div className="mt-4 max-w-xl">
-              <NewsletterSignup />
-            </div>
-          </section>
         </div>
       </section>
       <SiteFooter />
