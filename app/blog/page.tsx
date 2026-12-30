@@ -44,8 +44,8 @@ export default function BlogIndexPage() {
             <p className="inline-flex items-center gap-2 rounded-tb-pill border border-border bg-surface-raised px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secondary">
               Blog
             </p>
-            <h1 className="mt-6 text-balance text-5xl font-extrabold leading-[0.95] tracking-[-0.04em] text-primary sm:text-6xl md:text-7xl lg:text-[5.25rem]">
-              Notes for ambitious dads
+            <h1 className="tb-blog-title mt-6 text-primary">
+              Notes for <span className="tb-blog-hl">ambitious dads</span>
             </h1>
             <p className="mt-6 max-w-2xl text-pretty text-lg font-medium leading-relaxed text-primary/90 sm:text-xl">
               Practical writing on journaling, presence, and getting a clearer head.
