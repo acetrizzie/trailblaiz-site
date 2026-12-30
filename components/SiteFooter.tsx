@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/site";
 export function SiteFooter() {
   return (
     <footer className="border-t border-border py-10">
-      <div className="mx-auto flex w-full max-w-content flex-col gap-6 px-4 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto flex w-full max-w-content flex-col gap-6 px-4">
         <div className="flex items-center gap-3">
           <Link
             href="/"
@@ -17,13 +17,12 @@ export function SiteFooter() {
             <BrandMark size={28} className="shrink-0" />
           </Link>
           <div className="text-sm text-muted">
-            <p>© {new Date().getFullYear()} Trailblaiz · The smart voice journal for ambitious men carrying too much.</p>
-            <p className="mt-1">Google Play coming in 2027.</p>
+            <p>© {new Date().getFullYear()} Trailblaiz · The smart voice journal for ambitious men carrying too much. · Google Play coming in 2027.</p>
           </div>
         </div>
         <nav
           aria-label="Footer"
-          className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-secondary"
+          className="flex w-full flex-wrap items-center gap-x-4 gap-y-2 text-sm text-secondary lg:flex-nowrap"
         >
           <Link className="hover:text-primary" href="/blog/">
             Blog
