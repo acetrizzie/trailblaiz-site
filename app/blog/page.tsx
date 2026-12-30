@@ -1,10 +1,28 @@
 import type { Metadata } from "next";
+import { Anton, Inter } from "next/font/google";
 import Link from "next/link";
 
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { formatPostDate, getAllPosts } from "@/lib/blog";
+
+import "./blog-index.css";
+
+const anton = Anton({
+  weight: "400",
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-anton",
+});
+
+const inter = Inter({
+  weight: ["400", "500", "600", "700"],
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-inter",
+});
+
 
 export const metadata: Metadata = {
   title: {
@@ -36,6 +54,7 @@ export default function BlogIndexPage() {
   const [featured, ...rest] = posts;
 
   return (
+    <div className={`tb-blog-index ${anton.variable} ${inter.variable}`}>
     <main id="main-content" className="min-h-dvh">
       <SiteHeader />
       <section className="px-4 pb-16 pt-12 sm:pb-24 sm:pt-16">
@@ -175,5 +194,6 @@ export default function BlogIndexPage() {
       </section>
       <SiteFooter />
     </main>
+    </div>
   );
 }
